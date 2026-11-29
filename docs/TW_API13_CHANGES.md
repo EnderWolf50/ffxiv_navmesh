@@ -71,6 +71,7 @@ Pending in-game checks:
 - Load/reload, scene extraction, navmesh build and cache reload across territories; verify zone-shared-group filtering through `LayoutUtils.cs`'s packed `ExdZoneSharedGroup` structure.
 - Walking, flying, manual-input interruption and camera alignment. Confirm plugin-defined `CameraEx` offsets `0x140` through `0x15C` and `PlayerMoveControllerFlyInput` fields at `0x0` through `0x15` against live behavior.
 - Sinus Ardorum at the actual reconstruction stage: rebuilding and loading a cached mesh must complete; existing Cosmoliner and SS/tunnel paths must follow available routes. Upstream custom-link insertion throws when either endpoint has no nearby polygon, and the reference changes this behavior. If the target scene exposes that failure, capture the failing endpoint and active scene before selecting the smallest repair. Do not silently adopt phase/model gates or broaden search tolerances.
+  - 2026-11-30, at the player's current reconstruction stage: the mesh loaded without the custom-link exception, and a ground move-to near the base (`<-15.750, 1.690, 15.956>`) completed, with no vnavmesh error in `dalamud.log`. Cosmoliner and SS/tunnel routes have not been tried.
 - Gridania, Phaenna and other custom-territory links, plus collision debug rendering and the packed file readers used by extraction.
 - `vnavmesh.*` IPC consumers, including Lifestream, ChilledLeves and BOCCHI: ready status, path requests, movement and cancellation. No IPC source changed.
 
