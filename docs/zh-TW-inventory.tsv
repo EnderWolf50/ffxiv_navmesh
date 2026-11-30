@@ -415,7 +415,7 @@ a15bf60d37	vnavmesh/Debug/DebugNavmeshCustom.cs	96	log	-	[navmesh] schedule asyn
 2dde3415c6	vnavmesh/Debug/DebugNavmeshCustom.cs	144	log	-	Error building navmesh: {0}			
 dd69702f69	vnavmesh/Debug/DebugNavmeshCustom.cs	201	translate	P2	Navmesh properties		Navmesh 屬性	
 e7c072773c	vnavmesh/Debug/DebugNavmeshCustom.cs	205	translate	P2	Support flying	!Support=服務#Addon:1133:0	支援飛行	
-3655a52a0e	vnavmesh/Debug/DebugNavmeshCustom.cs	206	translate	P2	Load existing territory customization		載入現有的區域自訂	
+3655a52a0e	vnavmesh/Debug/DebugNavmeshCustom.cs	206	translate	P2	Load existing territory customization	!customization=外貌#glossary	載入現有的區域自訂	
 06d14afca8	vnavmesh/Debug/DebugNavmeshCustom.cs	213	translate	P2	Rebuild navmesh		重新建置 navmesh	
 63d145117d	vnavmesh/Debug/DebugNavmeshCustom.cs	219	translate	P2	Rebuild scene extract only		僅重新建置場景擷取	
 948c17605f	vnavmesh/Debug/DebugNavmeshCustom.cs	225	translate	P2	State: {0}		狀態：{0}	
