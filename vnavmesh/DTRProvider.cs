@@ -30,9 +30,9 @@ public class DTRProvider : IDisposable
         if (_dtrBarEntry.Shown)
         {
             var loadProgress = _manager.LoadTaskProgress;
-            var meshStatus = loadProgress >= 0 ? $"{loadProgress * 100:f0}%" : _manager.Navmesh != null ? "Ready" : "Not Ready";
+            var meshStatus = loadProgress >= 0 ? $"{loadProgress * 100:f0}%" : _manager.Navmesh != null ? Loc.T("Ready") : Loc.T("Not Ready");
             
-            var statusText = "Mesh: " + meshStatus;
+            var statusText = Loc.T("Mesh: ") + meshStatus;
             
             if (Service.Config.ShowQueryStatusInDTR)
             {
@@ -45,22 +45,22 @@ public class DTRProvider : IDisposable
                 if (pathfindInProgress || numQueued > 0)
                 {
                     var activeCount = pathfindInProgress ? 1 : 0;
-                    statusText += $" | Queries: {activeCount}";
+                    statusText += Loc.F(" | Queries: {0}", activeCount);
                     if (numQueued > 0)
-                        statusText += $" (+{numQueued} queued)";
+                        statusText += Loc.F(" (+{0} queued)", numQueued);
                 }
                 
                 // Show current operations
                 if (asyncMoveActive)
-                    statusText += " | Pathfinding";
+                    statusText += Loc.T(" | Pathfinding");
                 if (isMoving)
-                    statusText += " | Moving";
+                    statusText += Loc.T(" | Moving");
             }
             else
             {
                 // Fallback to original simple status for backward compatibility
                 if (_asyncMove.TaskInProgress || _followPath.Waypoints.Count > 0)
-                    statusText = "Mesh: Pathfinding";
+                    statusText = Loc.T("Mesh: Pathfinding");
             }
             
             _dtrBarEntry.Text = statusText;

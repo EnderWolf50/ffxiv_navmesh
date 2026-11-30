@@ -34,6 +34,7 @@ public sealed class Plugin : IDalamudPlugin
         InteropGenerator.Runtime.Resolver.GetInstance.Resolve();
 
         dalamud.Create<Service>();
+        Loc.Init(dalamud);
         Service.Config.Load(dalamud.ConfigFile);
         Service.Config.Modified += () => Service.Config.Save(dalamud.ConfigFile);
 
@@ -52,7 +53,7 @@ public sealed class Plugin : IDalamudPlugin
 
         var cmd = new CommandInfo(OnCommand)
         {
-            HelpMessage = """
+            HelpMessage = Loc.T("""
             Opens the debug menu.
             /vnav moveto <X> <Y> <Z> → move to raw coordinates
             /vnav movedir <X> <Y> <Z> → move this many units over (relative to player facing)
@@ -70,7 +71,7 @@ public sealed class Plugin : IDalamudPlugin
             /vnav aligncamera false|no|disable → disable aligning camera to movement direction
             /vnav dtr → toggle dtr status
             /vnav collider → toggle collision debug visualization
-            """,
+            """),
 
             ShowInHelp = true,
         };
@@ -95,6 +96,7 @@ public sealed class Plugin : IDalamudPlugin
         _asyncMove.Dispose();
         _followPath.Dispose();
         _navmeshManager.Dispose();
+        Loc.Dispose();
     }
 
     public static void DuoLog(Exception ex)

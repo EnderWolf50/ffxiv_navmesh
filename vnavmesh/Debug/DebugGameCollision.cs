@@ -64,19 +64,19 @@ public unsafe class DebugGameCollision : IDisposable
         if (_raycastHook != null)
         {
             bool hook = _raycastHook.IsEnabled;
-            if (ImGui.Checkbox("Log raycasts", ref hook))
+            if (ImGui.Checkbox(Loc.T("Log raycasts"), ref hook))
                 if (hook)
                     _raycastHook.Enable();
                 else
                     _raycastHook.Disable();
         }
 
-        if (_savedHit != null && ImGui.Button("Reset remembered raycast hit"))
+        if (_savedHit != null && ImGui.Button(Loc.T("Reset remembered raycast hit")))
             _savedHit = null;
 
         var module = Framework.Instance()->BGCollisionModule;
-        ImGui.TextUnformatted($"Module: {(nint)module:X}->{(nint)module->SceneManager:X} ({module->SceneManager->NumScenes} scenes, {module->LoadInProgressCounter} loads)");
-        ImGui.TextUnformatted($"Streaming: {SphereStr(module->ForcedStreamingSphere)} / {SphereStr(module->SceneManager->StreamingSphere)}");
+        ImGui.TextUnformatted(Loc.F("Module: {0:X}->{1:X} ({2} scenes, {3} loads)", (nint)module, (nint)module->SceneManager, module->SceneManager->NumScenes, module->LoadInProgressCounter));
+        ImGui.TextUnformatted(Loc.F("Streaming: {0} / {1}", SphereStr(module->ForcedStreamingSphere), SphereStr(module->SceneManager->StreamingSphere)));
         //module->ForcedStreamingSphere.W = 10000;
 
         GatherInfo();
@@ -158,20 +158,20 @@ public unsafe class DebugGameCollision : IDisposable
 
     private void DrawSettings()
     {
-        using var n = _tree.Node("Settings");
+        using var n = _tree.Node(Loc.T("Settings"));
         if (!n.Opened)
             return;
 
-        ImGui.Checkbox("Show objects with zero layer", ref _showZeroLayer);
+        ImGui.Checkbox(Loc.T("Show objects with zero layer"), ref _showZeroLayer);
         {
             var shownLayers = _availableLayers & _shownLayers;
-            using var layers = ImRaii.Combo("Shown layers", shownLayers == _availableLayers ? "All" : shownLayers.None() ? "None" : string.Join(", ", shownLayers.SetBits()));
+            using var layers = ImRaii.Combo(Loc.T("Shown layers"), shownLayers == _availableLayers ? Loc.T("All") : shownLayers.None() ? Loc.T("None") : string.Join(", ", shownLayers.SetBits()));
             if (layers)
             {
                 foreach (var i in _availableLayers.SetBits())
                 {
                     var shown = _shownLayers[i];
-                    if (ImGui.Checkbox($"Layer {i}", ref shown))
+                    if (ImGui.Checkbox(Loc.F("Layer {0}", i), ref shown))
                         _shownLayers[i] = shown;
                 }
             }
@@ -179,13 +179,13 @@ public unsafe class DebugGameCollision : IDisposable
 
         {
             var matMask = _materialMask & _availableMaterials;
-            using var materials = ImRaii.Combo("Material mask", matMask.None() ? "None" : matMask.Raw.ToString("X"));
+            using var materials = ImRaii.Combo(Loc.T("Material mask"), matMask.None() ? Loc.T("None") : matMask.Raw.ToString("X"));
             if (materials)
             {
                 foreach (var i in _availableMaterials.SetBits())
                 {
                     var filter = _materialMask[i];
-                    if (ImGui.Checkbox($"Material {1u << i:X16}", ref filter))
+                    if (ImGui.Checkbox(Loc.F("Material {0:X16}", 1u << i), ref filter))
                         _materialMask[i] = filter;
                 }
             }
@@ -193,24 +193,24 @@ public unsafe class DebugGameCollision : IDisposable
 
         {
             var matId = _materialId & _availableMaterials;
-            using var materials = ImRaii.Combo("Material id", matId.None() ? "None" : matId.Raw.ToString("X"));
+            using var materials = ImRaii.Combo(Loc.T("Material id"), matId.None() ? Loc.T("None") : matId.Raw.ToString("X"));
             if (materials)
             {
                 foreach (var i in _availableMaterials.SetBits())
                 {
                     var filter = _materialId[i];
-                    if (ImGui.Checkbox($"Material {1u << i:X16}", ref filter))
+                    if (ImGui.Checkbox(Loc.F("Material {0:X16}", 1u << i), ref filter))
                         _materialId[i] = filter;
                 }
             }
         }
 
         {
-            using var flags = ImRaii.Combo("Flag filter", _showOnlyFlagRaycast ? _showOnlyFlagVisit ? "Only when both flags are set" : "Only if raycast flag is set" : _showOnlyFlagVisit ? "Only if global visit flag is set" : "Show everything");
+            using var flags = ImRaii.Combo(Loc.T("Flag filter"), _showOnlyFlagRaycast ? _showOnlyFlagVisit ? Loc.T("Only when both flags are set") : Loc.T("Only if raycast flag is set") : _showOnlyFlagVisit ? Loc.T("Only if global visit flag is set") : Loc.T("Show everything"));
             if (flags)
             {
-                ImGui.Checkbox("Hide objects without raycast flag (0x1)", ref _showOnlyFlagRaycast);
-                ImGui.Checkbox("Hide objects without global viist flag (0x2)", ref _showOnlyFlagVisit);
+                ImGui.Checkbox(Loc.T("Hide objects without raycast flag (0x1)"), ref _showOnlyFlagRaycast);
+                ImGui.Checkbox(Loc.T("Hide objects without global viist flag (0x2)"), ref _showOnlyFlagVisit);
             }
         }
     }
@@ -718,7 +718,7 @@ public unsafe class DebugGameCollision : IDisposable
         foreach (var i in _availableLayers.SetBits())
         {
             var active = activeLayers[i];
-            if (ImGui.Checkbox($"Layer {i}", ref active))
+            if (ImGui.Checkbox(Loc.F("Layer {0}", i), ref active))
             {
                 activeLayers[i] = active;
                 coll->LayerMask = activeLayers.Raw;
@@ -726,11 +726,11 @@ public unsafe class DebugGameCollision : IDisposable
         }
 
         var raycast = (coll->VisibilityFlags & 1) != 0;
-        if (ImGui.Checkbox("Flag: raycast", ref raycast))
+        if (ImGui.Checkbox(Loc.T("Flag: raycast"), ref raycast))
             coll->VisibilityFlags ^= 1;
 
         var globalVisit = (coll->VisibilityFlags & 2) != 0;
-        if (ImGui.Checkbox("Flag: global visit", ref globalVisit))
+        if (ImGui.Checkbox(Loc.T("Flag: global visit"), ref globalVisit))
             coll->VisibilityFlags ^= 2;
     }
 

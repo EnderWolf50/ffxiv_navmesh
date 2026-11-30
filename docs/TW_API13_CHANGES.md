@@ -10,10 +10,11 @@
 
 ## Changes
 
-No production source, project, dependency, version, interface or IPC changes. The branch adds only these maintenance documents:
+No dependency, version, navigation or IPC changes. The branch adds these maintenance documents and the interface localization:
 
 - `AGENTS.md`: identifies this branch and its IPC, behavior and build-version invariants.
 - `docs/TW_API13_CHANGES.md`: records lineage, the reference audit and verification limits.
+- Traditional Chinese (Taiwan) interface localization: added `vnavmesh/Loc.cs`, embedded `vnavmesh/Localization/zh-TW.json` (146 catalog entries) in `vnavmesh.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and called `Loc.Init`/`Loc.Dispose` in `Plugin.cs`. Wrapped with `Loc.T`/`Loc.F` (Chinese only while Dalamud's `UiLanguage` is `tw`, English otherwise): the `/vnav` help message, the Config tab in `Config.cs`, the tab names in `MainWindow.cs`, the DTR status in `DTRProvider.cs`, the "Failed to find path" chat message in `AsyncMoveRequest.cs`, the navmesh build parameters and their help in `NavmeshSettings.cs` (inside its draw helpers), and the debug tabs' controls in `Debug/`. The debug tabs' data trees (struct fields and values) stay English. Hard-coded: `Punchline` and `Description` in `vnavmesh/vnavmesh.json`. No IPC, command token or navigation change.
 
 Reference audit (six non-merge commits; the additional merge commit introduces no separate change):
 
@@ -43,7 +44,7 @@ dotnet build vnavmesh/vnavmesh.csproj -c Release --no-restore "-p:DalamudLibPath
 
 The evaluated reference root was the explicitly supplied Taiwan installation, the framework was `net9.0-windows`, and lockfile restore was enabled. The primary project and four DotRecast dependency projects restored successfully. Release build succeeded with 16 warnings (obsolete `IClientState.LocalPlayer` uses, an unused variable and unreachable dependency code) and zero errors.
 
-Last verified build: 2026-11-27, source commit `5f512e573381f6ba5f7d486a7da107161b372d6a`. Only documentation sits above that revision; production source is identical to the built commit.
+Last verified build: 2026-11-27, source commit `5f512e573381f6ba5f7d486a7da107161b372d6a`. Only documentation sat above that revision then; the localization commit changes production source and was built in Release on 2026-12-01 (16 warnings, the same as before; 0 errors), not packaged or deployed.
 
 - Packaged `DalamudApiLevel`: 13.
 - Packaged `AssemblyVersion`: 1.1.2.1, matching the upstream tag and its release workflow's `AssemblyVersion` property.
@@ -68,6 +69,7 @@ Mechanical checks on 2026-11-27:
 
 Pending in-game checks:
 
+- Localization: with Dalamud language `tw`, `/vnav` opens the window with Chinese tab names, the Config tab and Navmesh custom → Navmesh properties labels and help markers in Chinese, `/xlhelp` shows the Chinese `/vnav` help, and the DTR entry reads 「網格：就緒」; after switching Dalamud to English the same window, help and DTR entry are English again.
 - Load/reload, scene extraction, navmesh build and cache reload across territories; verify zone-shared-group filtering through `LayoutUtils.cs`'s packed `ExdZoneSharedGroup` structure.
 - Walking, flying, manual-input interruption and camera alignment. Confirm plugin-defined `CameraEx` offsets `0x140` through `0x15C` and `PlayerMoveControllerFlyInput` fields at `0x0` through `0x15` against live behavior.
 - Sinus Ardorum at the actual reconstruction stage: rebuilding and loading a cached mesh must complete; existing Cosmoliner and SS/tunnel paths must follow available routes. Upstream custom-link insertion throws when either endpoint has no nearby polygon, and the reference changes this behavior. If the target scene exposes that failure, capture the failing endpoint and active scene before selecting the smallest repair. Do not silently adopt phase/model gates or broaden search tolerances.

@@ -1,0 +1,764 @@
+id	file	line	state	priority	en	terms	zh	note
+f792c08150	meshtool/Program.cs	8	parser	-	export			
+7efb2a41b7	meshtool/Program.cs	12	preserve	-	Usage: {0} export <path-to-file>			meshtool console tool, not part of the plugin
+c74a6c5419	meshtool/Program.cs	30	preserve	-	wrote converted mesh to {0}			meshtool console tool, not part of the plugin
+630ebc24a4	vnavmesh/Angle.cs	52	preserve	-	f0			
+0465b1e048	vnavmesh/AsyncMoveRequest.cs	48	log	-	Pathfinding complete			
+f836b01fd6	vnavmesh/AsyncMoveRequest.cs	55	translate	P0	Failed to find path		找不到路徑	chat via Plugin.DuoLog; also logged
+30e5f807b3	vnavmesh/AsyncMoveRequest.cs	66	log	-	Pathfinding task is in progress...			
+08470a23d3	vnavmesh/AsyncMoveRequest.cs	70	log	-	 within {0}y			
+d2f20804c3	vnavmesh/AsyncMoveRequest.cs	70	preserve	-				
+a55ca7937b	vnavmesh/AsyncMoveRequest.cs	72	log	-	Queueing {0}-to {1:f3}{2}			
+7f67cdd5ae	vnavmesh/AsyncMoveRequest.cs	72	log	-	fly			
+d169d88431	vnavmesh/AsyncMoveRequest.cs	72	log	-	move			
+afe2dda435	vnavmesh/BitMask.cs	56	preserve	-	{0:X}			
+aa157dd398	vnavmesh/Config.cs	37	translate	P1	Automatically load/build navigation data when changing zones		切換區域時自動載入/建置導航資料	
+29ce2d903c	vnavmesh/Config.cs	39	translate	P1	Enable DTR bar		啟用 DTR 欄	glossary: DTR bar=DTR 欄
+86a24fdce0	vnavmesh/Config.cs	41	translate	P1	Show detailed query status in DTR		在 DTR 中顯示詳細查詢狀態	
+3f5ce0f11d	vnavmesh/Config.cs	43	translate	P1	Align camera to movement direction		將鏡頭對齊移動方向	
+988f6fb1c1	vnavmesh/Config.cs	48	translate	P1	Camera height (degrees)	Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0	鏡頭高度（度）	
+e7ee7f2753	vnavmesh/Config.cs	51	translate	P1	Show active waypoints		顯示作用中的路徑點	
+e83eac271b	vnavmesh/Config.cs	53	translate	P1	Always visualize game collision		一律視覺化顯示遊戲碰撞	
+1392b070fc	vnavmesh/Config.cs	55	translate	P1	Cancel current path on player movement input		玩家輸入移動操作時取消目前路徑	
+f2e6acea64	vnavmesh/Config.cs	57	translate	P1	Stop pathing when stuck		卡住時停止尋路	
+5d2c3ad4fa	vnavmesh/Config.cs	61	translate	P1	Max cores used during mesh build		建置網格時使用的最大核心數	
+3be8176b29	vnavmesh/Config.cs	63	translate	P1	0 = use all available; positive number = use that many cores; negative number = leave that many cores idle		0 = 使用所有可用核心；正數 = 使用該數量的核心；負數 = 保留該數量的核心閒置	
+30c238976b	vnavmesh/Config.cs	67	translate	P1	Stuck tolerance (yalms/second)	yalm=星碼#glossary	卡住容許值（星碼/秒）	
+1cf920d6ac	vnavmesh/Config.cs	70	translate	P1	The minimum distance the object must move each frame to avoid being considered stuck.		物件每幀必須移動的最小距離，以免被判定為卡住。	
+c6883d7eec	vnavmesh/Config.cs	72	translate	P1	Stuck timeout (ms)		卡住逾時（毫秒）	
+0bf933a060	vnavmesh/Config.cs	75	translate	P1	How long you can remain under the stuck threshold before stopping.		可在卡住門檻以下停留多久才停止。	
+3fd64b8731	vnavmesh/Config.cs	77	translate	P1	Retry pathing after stop		停止後重新尋路	
+03e8789aa0	vnavmesh/Config.cs	80	translate	P1	If enabled, the agent will attempt to re-path after being considered stuck.		啟用後，代理會在被判定為卡住後嘗試重新尋路。	
+c5ef7321d7	vnavmesh/Config.cs	84	translate	P1	Randomness Multiplier		隨機性倍率	
+00b2a874d2	vnavmesh/Config.cs	84	preserve	-	%.2f			
+f6d5f8c250	vnavmesh/Config.cs	94	internal-id	-	Version			config JSON key
+4f00796679	vnavmesh/Config.cs	95	internal-id	-	Payload			config JSON key
+20078e29e1	vnavmesh/Config.cs	101	log	-	Failed to save config to {0}: {1}			
+d638c394bb	vnavmesh/Config.cs	111	internal-id	-	Version			config JSON key
+a279b68779	vnavmesh/Config.cs	112	internal-id	-	Payload			config JSON key
+c149ba2368	vnavmesh/Config.cs	132	log	-	Failed to load config from {0}: {1}			
+f1c42f9e12	vnavmesh/Customizations/Z0130UldahStepsofNald.cs	11	internal-id	-	bg/ffxiv/wil_w1/twn/common/collision/w1t0_f0_kadn1.pcb			collision path or mesh key
+5b7e85e1ca	vnavmesh/Customizations/Z0132NewGridania.cs	13	internal-id	-	bg/ffxiv/fst_f1/twn/common/collision/f1t0_a0_plnt1.pcb			collision path or mesh key
+3b0e335b16	vnavmesh/Customizations/Z0134MiddleLaNoscea.cs	12	parser	-	bg/ffxiv/sea_s1/fld/s1f1/collision/tr			
+4a8910217b	vnavmesh/Customizations/Z0155CoerthasCentralHighlands.cs	16	internal-id	-	bg/ffxiv/roc_r1/fld/r1f1/collision/r1f1_b7_astr1.pcb			collision path or mesh key
+a813f1de38	vnavmesh/Customizations/Z0171DzemaelDarkhold.cs	11	parser	-	bg/ffxiv/roc_r1/rad/r1r1/collision/r1r1_a1_dor			
+315d3b7024	vnavmesh/Customizations/Z0363TheLostCityofAmdapor.cs	11	internal-id	-	bg/ffxiv/fst_f1/dun/f1d5/collision/f1d5_a2_door2.pcb			collision path or mesh key
+7ff159c4f1	vnavmesh/Customizations/Z0365TheStoneVigilHard.cs	11	internal-id	-	bg/ffxiv/roc_r1/dun/r1d2/collision/r1d2_x1_rubb1.pcb			collision path or mesh key
+4dd4aa755f	vnavmesh/Customizations/Z0387SastashaHard.cs	11	internal-id	-	bg/ffxiv/sea_s1/dun/s1d7/collision/s1d7_b1_mud2.pcb			collision path or mesh key
+b6a5abb2bd	vnavmesh/Customizations/Z0795EurekaPyros.cs	13	parser	-	bg/ex2/05_zon_z3/fld/z3fc/collision/tr			
+64f39e0981	vnavmesh/Customizations/Z0822MtGulg.cs	11	internal-id	-	<plane one-sided>			collision path or mesh key
+a0e69f286e	vnavmesh/Customizations/Z0823TheQitanaRavel.cs	11	internal-id	-	<plane one-sided>			collision path or mesh key
+210498a92e	vnavmesh/Customizations/Z0827EurekaHydatos.cs	14	parser	-	bg/ex2/05_zon_z3/fld/z3fd/collision/tr			
+541a129eeb	vnavmesh/Customizations/Z1038CopperbellMines.cs	11	internal-id	-	bg/ffxiv/wil_w1/dun/w1d1/collision/w1d1_a2_wall1.pcb			collision path or mesh key
+1f78532b34	vnavmesh/Customizations/Z1042TheStoneVigil.cs	11	internal-id	-	bg/ffxiv/roc_r1/dun/r1d1/collision/r1d1_b1_sas03.pcb			collision path or mesh key
+232436cc0c	vnavmesh/Customizations/Z1110AetherochemicalResearchFacility.cs	11	internal-id	-	<box>			collision path or mesh key
+3c5f3360f0	vnavmesh/Customizations/Z1113Xelphatol.cs	10	internal-id	-	<box>			collision path or mesh key
+0cdeb10fd3	vnavmesh/Customizations/Z1188Kozamauka.cs	11	internal-id	-	bg/ex5/02_ykt_y6/fld/y6f2/collision/y6f2_x0_tst00.pcb			collision path or mesh key
+75a00b2599	vnavmesh/Customizations/Z1190Shaaloani.cs	12	parser	-	bg/ex5/01_xkt_x6/fld/x6f1/collision/tr			
+299cf92f4f	vnavmesh/Customizations/Z1193WorqorZormor.cs	11	internal-id	-	bg/ex5/02_ykt_y6/dun/y6d2/collision/y6d2_a1_cry03.pcb			collision path or mesh key
+06446a0cf9	vnavmesh/Customizations/Z1237SinusArdorum.cs	21	internal-id	-	bg/ffxiv/cos_c1/hou/common/collision/c1w0_03_t300a.pcb			collision path or mesh key
+a770001ec4	vnavmesh/Customizations/Z1237SinusArdorum.cs	21	internal-id	-	bg/ffxiv/cos_c1/hou/common/collision/c1w0_03_t200a.pcb			collision path or mesh key
+a51aea00a6	vnavmesh/Customizations/Z1237SinusArdorum.cs	37	internal-id	-	bg/ffxiv/cos_c1/hou/common/collision/c1w0_03_t100a.pcb			collision path or mesh key
+df77fa2447	vnavmesh/Customizations/Z1237SinusArdorum.cs	48	internal-id	-	bg/ffxiv/cos_c1/hou/common/collision/c1w0_00_bx00d.pcb			collision path or mesh key
+779974096b	vnavmesh/Customizations/Z1252OccultCrescentSouthHorn.cs	14	internal-id	-	bg/ex5/03_ocn_o6/btl/o6b1/collision/o6b1_a5_stc02.pcb			collision path or mesh key
+18425f454f	vnavmesh/Customizations/Z1291Phaenna.cs	17	internal-id	-	bg/ffxiv/cos_c1/hou/c1w2/collision/c1w2_03_t200a.pcb			collision path or mesh key
+90f71bcfbd	vnavmesh/Customizations/Z1291Phaenna.cs	40	internal-id	-	bg/ffxiv/cos_c1/hou/c1w2/collision/c1w2_t0_roc31.pcb			collision path or mesh key
+671a0610c7	vnavmesh/DTRProvider.cs	19	preserve	-	vnavmesh			
+76da32455e	vnavmesh/DTRProvider.cs	33	preserve	-	{0:f0}%			
+8eff8c599f	vnavmesh/DTRProvider.cs	33	translate	P0	Ready		就緒	
+37ab31982d	vnavmesh/DTRProvider.cs	33	translate	P0	Not Ready		未就緒	
+ca1da3f51e	vnavmesh/DTRProvider.cs	35	translate	P0	Mesh: 		網格：	
+078ff9b7f0	vnavmesh/DTRProvider.cs	48	translate	P0	 | Queries: {0}		 | 查詢：{0}	
+682689e303	vnavmesh/DTRProvider.cs	50	translate	P0	 (+{0} queued)		 (+{0} 排隊中)	
+078ae4da7f	vnavmesh/DTRProvider.cs	55	translate	P0	 | Pathfinding		 | 尋路中	
+eb1884f510	vnavmesh/DTRProvider.cs	57	translate	P0	 | Moving		 | 移動中	
+9d4103deac	vnavmesh/DTRProvider.cs	63	translate	P0	Mesh: Pathfinding		網格：尋路中	
+60b728dd6b	vnavmesh/Debug/DebugCompactHeightfield.cs	50	preserve	-	Compact heightfield			debug data tree: struct fields and values
+23dcdd0071	vnavmesh/Debug/DebugCompactHeightfield.cs	55	preserve	-	Config: walkable height={0}, walkable climb={1}, border={2}			debug data tree: struct fields and values
+45ecb36b34	vnavmesh/Debug/DebugCompactHeightfield.cs	57	preserve	-	Cells ({0} spans total)###cells			debug data tree: struct fields and values
+7b0a208338	vnavmesh/Debug/DebugCompactHeightfield.cs	72	preserve	-	[*x{0}]			
+a2b98b97d7	vnavmesh/Debug/DebugCompactHeightfield.cs	76	preserve	-	[{0}x{1}]: {2} spans starting from {3}			debug data tree: struct fields and values
+0f71503213	vnavmesh/Debug/DebugCompactHeightfield.cs	84	preserve	-	y={0}+{1}, conn={2} {3} {4} {5}, reg={6} ({7}), dist={8}, area={9}			debug data tree: struct fields and values
+1e8246feb0	vnavmesh/Debug/DebugCompactHeightfield.cs	84	preserve	-	normal			debug data tree: struct fields and values
+d09c71bea7	vnavmesh/Debug/DebugCompactHeightfield.cs	84	preserve	-	border			debug data tree: struct fields and values
+a9288cd95b	vnavmesh/Debug/DebugCompactHeightfield.cs	94	preserve	-	Distance field (max distance = {0})###dist	Distance=距離#Addon:6691:0		debug data tree: struct fields and values
+a71de75fcf	vnavmesh/Debug/DebugCompactHeightfield.cs	97	preserve	-	Regions ({0})###regions			debug data tree: struct fields and values
+29b78768da	vnavmesh/Debug/DebugCompactHeightfield.cs	105	preserve	-	Region {0}: {1} spans, offset {2}###reg_{3}	Region=區域#Addon:870:0		debug data tree: struct fields and values
+6c6f273953	vnavmesh/Debug/DebugCompactHeightfield.cs	123	preserve	-	{0}: [{1}x{2}]: y={3}+{4}			debug data tree: struct fields and values
+a7150b8b3b	vnavmesh/Debug/DebugCompactHeightfield.cs	152	log	-	Unexpected gap in compact heightfield spans: cell {0}x{1} has starting index {2}, where {3} was expected			
+8d7b82526b	vnavmesh/Debug/DebugCompactHeightfield.cs	178	log	-	chf solid visualization build time: {0:f3}ms			
+d8416a5571	vnavmesh/Debug/DebugCompactHeightfield.cs	200	log	-	chf distance visualization build time: {0:f3}ms			
+c0f3615360	vnavmesh/Debug/DebugCompactHeightfield.cs	231	log	-	chf region visualization build time: {0:f3}ms			
+d0950057a0	vnavmesh/Debug/DebugContourSet.cs	26	preserve	-	Contour set			debug data tree: struct fields and values
+3b2a8dd43f	vnavmesh/Debug/DebugContourSet.cs	31	preserve	-	Misc: border size={0}, max error={1}			debug data tree: struct fields and values
+5a7eb4ee9a	vnavmesh/Debug/DebugContourSet.cs	33	preserve	-	Contours ({0})###contours			debug data tree: struct fields and values
+e9d3efb68e	vnavmesh/Debug/DebugContourSet.cs	43	preserve	-	Contour {0}: area={1}, region={2}			debug data tree: struct fields and values
+4185dc0a69	vnavmesh/Debug/DebugContourSet.cs	48	preserve	-	Simplified vertices ({0})###simp	Simplified=簡單啟用#Addon:4286:0		debug data tree: struct fields and values
+5892fb7b77	vnavmesh/Debug/DebugContourSet.cs	60	preserve	-	{0}: {1}x{2}x{3}, reg={4}, border={5}, areaborder={6}			debug data tree: struct fields and values
+64b4da0142	vnavmesh/Debug/DebugContourSet.cs	66	preserve	-	Raw vertices ({0})###raw			debug data tree: struct fields and values
+d3db729079	vnavmesh/Debug/DebugContourSet.cs	78	preserve	-	{0}: {1}x{2}x{3}, reg={4}, border={5}, areaborder={6}			debug data tree: struct fields and values
+79cd1b2907	vnavmesh/Debug/DebugContourSet.cs	94	preserve	-	Region connections	Region=區域#Addon:870:0		debug data tree: struct fields and values
+0f9e924b5f	vnavmesh/Debug/DebugDetourNavmesh.cs	58	preserve	-	Detour navmesh			debug data tree: struct fields and values
+db8eee3b11	vnavmesh/Debug/DebugDetourNavmesh.cs	63	preserve	-	Origin: {0}			debug data tree: struct fields and values
+4f8d8d7d13	vnavmesh/Debug/DebugDetourNavmesh.cs	64	preserve	-	Tile size: {0:f3}x{1:f3} (max {2} polys per tile)			debug data tree: struct fields and values
+5752937594	vnavmesh/Debug/DebugDetourNavmesh.cs	66	preserve	-	Tiles (max {0})###tiles			debug data tree: struct fields and values
+d3cf7a5126	vnavmesh/Debug/DebugDetourNavmesh.cs	76	preserve	-	Tile {0} at {1}x{2}x{3}: flags={4:X}, salt={5}, base poly ref={6:X}###{7}			debug data tree: struct fields and values
+3bf799b23c	vnavmesh/Debug/DebugDetourNavmesh.cs	80	preserve	-	Header: magic={0:X}, version={1}, user-id={2}			debug data tree: struct fields and values
+90363e1f59	vnavmesh/Debug/DebugDetourNavmesh.cs	81	preserve	-	Bounds: [{0}]-[{1}] (quant={2})			debug data tree: struct fields and values
+07ecca2440	vnavmesh/Debug/DebugDetourNavmesh.cs	83	preserve	-	Polygons ({0})			debug data tree: struct fields and values
+6150310600	vnavmesh/Debug/DebugDetourNavmesh.cs	92	preserve	-	{0} (0x{1:X}): {2} vertices, flags={3:X}, area={4}, polytype={5}			debug data tree: struct fields and values
+ffd22a6e19	vnavmesh/Debug/DebugDetourNavmesh.cs	98	preserve	-	{0} ({1}), neighbours={2:X}			debug data tree: struct fields and values
+d95a87ac1d	vnavmesh/Debug/DebugDetourNavmesh.cs	104	preserve	-	Link {0}: refs={1:X}, edge={2}, side={3}, bmin={4}, bmax={5}			debug data tree: struct fields and values
+71a9dbf242	vnavmesh/Debug/DebugDetourNavmesh.cs	112	preserve	-	Vertices ({0})			debug data tree: struct fields and values
+2bedf6249c	vnavmesh/Debug/DebugDetourNavmesh.cs	117	preserve	-	{0}: {1:f3}			
+4d6a97846d	vnavmesh/Debug/DebugDetourNavmesh.cs	122	preserve	-	Detail ({0} submeshes, {1} total verts, {2} total prims)			debug data tree: struct fields and values
+c87839c7ce	vnavmesh/Debug/DebugDetourNavmesh.cs	132	preserve	-	{0}: base verts={1}			debug data tree: struct fields and values
+5060b3b448	vnavmesh/Debug/DebugDetourNavmesh.cs	138	preserve	-	Triangles ({0} triangles starting from {1})			debug data tree: struct fields and values
+a17a537531	vnavmesh/Debug/DebugDetourNavmesh.cs	152	preserve	-	{0}: {1}x{2}x{3} ({4:f3}x{5:f3}x{6:f3}), flags={7:X}			debug data tree: struct fields and values
+530bcbd3c8	vnavmesh/Debug/DebugDetourNavmesh.cs	158	preserve	-	Vertices ({0} starting from {1})			debug data tree: struct fields and values
+0408107864	vnavmesh/Debug/DebugDetourNavmesh.cs	165	preserve	-	{0}: {1:f3}			
+3b93da2805	vnavmesh/Debug/DebugDetourNavmesh.cs	174	preserve	-	Links ({0} max)			debug data tree: struct fields and values
+809a2efeb7	vnavmesh/Debug/DebugDetourNavmesh.cs	175	preserve	-	Bounding volumes ({0})			debug data tree: struct fields and values
+9b4dd9cf70	vnavmesh/Debug/DebugDetourNavmesh.cs	176	preserve	-	Off-mesh connections ({0} starting from primitive #{1})			debug data tree: struct fields and values
+1fdcf7191d	vnavmesh/Debug/DebugDetourNavmesh.cs	183	preserve	-	Detour query			debug data tree: struct fields and values
+f3ed442f93	vnavmesh/Debug/DebugDetourNavmesh.cs	191	preserve	-	{0}: {1:X}, parent={2}, enter={3}, cost={4}, total={5}, state={6}, flags={7}			debug data tree: struct fields and values
+e62112ff03	vnavmesh/Debug/DebugDetourNavmesh.cs	239	log	-	navmesh rough visualization tile #{0} build time: {1:f3}ms			
+5997e73d66	vnavmesh/Debug/DebugDetourNavmesh.cs	286	log	-	navmesh detail visualization tile #{0} build time: {1:f3}ms			
+a5f1bde1bf	vnavmesh/Debug/DebugDetourNavmesh.cs	459	log	-	vertex {0} is out of bounds for tile			
+463067d28e	vnavmesh/Debug/DebugDrawer.cs	37	log	-	Failed to set up renderer; some debug visualization will be unavailable: {0}			
+a8225c5a9f	vnavmesh/Debug/DebugDrawer.cs	90	preserve	-	world_overlay			
+bec9fade99	vnavmesh/Debug/DebugExportObj.cs	57	internal-id	-	{0}/tr{1:d4}.pcb			file path
+4206bdd5f7	vnavmesh/Debug/DebugExportObj.cs	92	preserve	-	v {0} {1} {2}			
+d3cd930c08	vnavmesh/Debug/DebugExportObj.cs	94	preserve	-	f {0} {1} {2}			
+57e51513c7	vnavmesh/Debug/DebugExtractedCollision.cs	46	preserve	-	Scene definition			debug data tree: struct fields and values
+1b0e135903	vnavmesh/Debug/DebugExtractedCollision.cs	50	preserve	-	Terrain ({0})###terrain	Terrain=可選探索目的地#Addon:14343:0		debug data tree: struct fields and values
+ea889d0238	vnavmesh/Debug/DebugExtractedCollision.cs	61	preserve	-	BGParts ({0})###bgparts			debug data tree: struct fields and values
+73679671e1	vnavmesh/Debug/DebugExtractedCollision.cs	71	preserve	-	{0}			
+397fc2de4d	vnavmesh/Debug/DebugExtractedCollision.cs	71	preserve	-	<missing>			debug data tree: struct fields and values
+bbba67a243	vnavmesh/Debug/DebugExtractedCollision.cs	71	preserve	-	Mesh {0}			debug data tree: struct fields and values
+02e8762e2d	vnavmesh/Debug/DebugExtractedCollision.cs	72	preserve	-	[{0:X}] {1} at {2} ({3:X}) (coll={4:X})###{5:X}			debug data tree: struct fields and values
+8ae341c7ac	vnavmesh/Debug/DebugExtractedCollision.cs	82	preserve	-	Part			debug data tree: struct fields and values
+a076605188	vnavmesh/Debug/DebugExtractedCollision.cs	85	preserve	-	Shape			debug data tree: struct fields and values
+af29b4c964	vnavmesh/Debug/DebugExtractedCollision.cs	86	preserve	-	Shape min: {0}			debug data tree: struct fields and values
+c0fea5a234	vnavmesh/Debug/DebugExtractedCollision.cs	87	preserve	-	Shape max: {0}			debug data tree: struct fields and values
+2fef88f62e	vnavmesh/Debug/DebugExtractedCollision.cs	94	preserve	-	Colliders ({0})###coll			debug data tree: struct fields and values
+4ed3c9c2ae	vnavmesh/Debug/DebugExtractedCollision.cs	101	preserve	-	[{0:X}] {1}{2} at {3} ({4:X}) (coll={5:X})###{6:X}			debug data tree: struct fields and values
+b67137e5c4	vnavmesh/Debug/DebugExtractedCollision.cs	101	preserve	-	 '{0}'			
+d30bbb0d95	vnavmesh/Debug/DebugExtractedCollision.cs	101	preserve	-				
+50363107d3	vnavmesh/Debug/DebugExtractedCollision.cs	111	preserve	-	Part			debug data tree: struct fields and values
+00af3078b3	vnavmesh/Debug/DebugExtractedCollision.cs	120	preserve	-	{0} position: {1}			debug data tree: struct fields and values
+2c1132a548	vnavmesh/Debug/DebugExtractedCollision.cs	121	preserve	-	{0} rotation: {1}			debug data tree: struct fields and values
+e4c2800edb	vnavmesh/Debug/DebugExtractedCollision.cs	122	preserve	-	{0} scale: {1}			debug data tree: struct fields and values
+59fd78b462	vnavmesh/Debug/DebugExtractedCollision.cs	125	preserve	-				
+92f21025b9	vnavmesh/Debug/DebugExtractedCollision.cs	129	preserve	-	Extracted geometry			debug data tree: struct fields and values
+4714c15732	vnavmesh/Debug/DebugExtractedCollision.cs	135	translate	P2	Filter		過濾	
+ae91f369ec	vnavmesh/Debug/DebugExtractedCollision.cs	137	translate	P2	Export to DotRecast obj file		匯出為 DotRecast obj 檔案	
+2a45d34ca2	vnavmesh/Debug/DebugExtractedCollision.cs	149	preserve	-	{0}: flags={1}			debug data tree: struct fields and values
+2d40b8a886	vnavmesh/Debug/DebugExtractedCollision.cs	155	preserve	-	Parts ({0})###parts			debug data tree: struct fields and values
+4e31bd5d12	vnavmesh/Debug/DebugExtractedCollision.cs	168	preserve	-	Vertices ({0})###verts			debug data tree: struct fields and values
+444818f00c	vnavmesh/Debug/DebugExtractedCollision.cs	174	preserve	-	{0}: {1:f3}			
+3a6be782b5	vnavmesh/Debug/DebugExtractedCollision.cs	179	preserve	-	Primitives ({0})###prims			debug data tree: struct fields and values
+3eb42adbc7	vnavmesh/Debug/DebugExtractedCollision.cs	189	preserve	-	{0}: {1}x{2}x{3} ({4:f3} x {5:f3} x {6:f3}) ({7})			debug data tree: struct fields and values
+052c065371	vnavmesh/Debug/DebugExtractedCollision.cs	201	preserve	-	Instances ({0})###instances	Instances=任務內#Addon:7959:0		debug data tree: struct fields and values
+72c7db52a0	vnavmesh/Debug/DebugExtractedCollision.cs	208	preserve	-	{0}: {1:f3}-{2:f3}, R0 = {3:f3}, R1 = {4:f3}, R2 = {5:f3}, R3 = {6:f3}, {7:f3} - {8:f3} (+: {9}, -: {10})	R3=右類比搖桿按鍵#Addon:6055:0		debug data tree: struct fields and values
+e21d9932f3	vnavmesh/Debug/DebugExtractedCollision.cs	262	log	-	mesh visualization build time: {0:f3}ms			
+65b4d0035b	vnavmesh/Debug/DebugExtractedCollision.cs	332	internal-id	-	{0}/export/{1}.obj			file path
+bb1f710810	vnavmesh/Debug/DebugExtractedCollision.cs	358	preserve	-	v {0:f6} {1:f6} {2:f6}			
+177037c024	vnavmesh/Debug/DebugExtractedCollision.cs	361	preserve	-	f {0} {1} {2}			
+c1c5aa122f	vnavmesh/Debug/DebugExtractedCollision.cs	363	log	-	wrote DotRecast geom file to {0}			
+53efb0eeff	vnavmesh/Debug/DebugGameCollision.cs	67	translate	P2	Log raycasts		記錄射線檢測	
+e0a3ad0212	vnavmesh/Debug/DebugGameCollision.cs	74	translate	P2	Reset remembered raycast hit		重設記住的射線檢測命中點	
+0a08f0e3b8	vnavmesh/Debug/DebugGameCollision.cs	78	translate	P2	Module: {0:X}->{1:X} ({2} scenes, {3} loads)		模組：{0:X}->{1:X}（{2} 個場景，{3} 次載入）	
+b21c4f5a83	vnavmesh/Debug/DebugGameCollision.cs	79	translate	P2	Streaming: {0} / {1}		串流：{0} / {1}	
+4cb5255061	vnavmesh/Debug/DebugGameCollision.cs	161	translate	P2	Settings		設定	
+c2bb46f77b	vnavmesh/Debug/DebugGameCollision.cs	165	translate	P2	Show objects with zero layer		顯示圖層為零的物件	
+b8672d50d9	vnavmesh/Debug/DebugGameCollision.cs	168	translate	P2	Shown layers		顯示的圖層	
+d2427b1975	vnavmesh/Debug/DebugGameCollision.cs	168	translate	P2	All		全部	
+af05bb1f8c	vnavmesh/Debug/DebugGameCollision.cs	168	translate	P2	None		無	
+e0dc6d9c3a	vnavmesh/Debug/DebugGameCollision.cs	168	preserve	-	, 			
+55462d3421	vnavmesh/Debug/DebugGameCollision.cs	174	translate	P2	Layer {0}		圖層 {0}	
+f3722ebf70	vnavmesh/Debug/DebugGameCollision.cs	182	translate	P2	Material mask	!Material=必要素材#Addon:10372:0	材質遮罩	
+a1de2aac55	vnavmesh/Debug/DebugGameCollision.cs	182	translate	P2	None		無	
+7b2f2787f0	vnavmesh/Debug/DebugGameCollision.cs	182	preserve	-	X			
+cfef2626d7	vnavmesh/Debug/DebugGameCollision.cs	188	translate	P2	Material {0:X16}	!Material=必要素材#Addon:10372:0	材質 {0:X16}	
+1ddbc811d8	vnavmesh/Debug/DebugGameCollision.cs	196	translate	P2	Material id	!Material=必要素材#Addon:10372:0	材質 ID	
+ab220c0c43	vnavmesh/Debug/DebugGameCollision.cs	196	translate	P2	None		無	
+2af4339831	vnavmesh/Debug/DebugGameCollision.cs	196	preserve	-	X			
+51049e1a34	vnavmesh/Debug/DebugGameCollision.cs	202	translate	P2	Material {0:X16}	!Material=必要素材#Addon:10372:0	材質 {0:X16}	
+6e49374692	vnavmesh/Debug/DebugGameCollision.cs	209	translate	P2	Flag filter	!flag=旗標#glossary	旗標過濾	
+18fc23bb0c	vnavmesh/Debug/DebugGameCollision.cs	209	translate	P2	Only when both flags are set		僅在兩個旗標都設定時	
+4a9f1ababd	vnavmesh/Debug/DebugGameCollision.cs	209	translate	P2	Only if raycast flag is set	!flag=旗標#glossary	僅在設定射線檢測旗標時	
+dad03d8d21	vnavmesh/Debug/DebugGameCollision.cs	209	translate	P2	Only if global visit flag is set	!flag=旗標#glossary	僅在設定全域造訪旗標時	
+64343917e6	vnavmesh/Debug/DebugGameCollision.cs	209	translate	P2	Show everything		顯示全部	
+59faf20956	vnavmesh/Debug/DebugGameCollision.cs	212	translate	P2	Hide objects without raycast flag (0x1)	!flag=旗標#glossary	隱藏沒有射線檢測旗標的物件 (0x1)	
+7730857a3d	vnavmesh/Debug/DebugGameCollision.cs	213	translate	P2	Hide objects without global viist flag (0x2)	!flag=旗標#glossary	隱藏沒有全域造訪旗標的物件 (0x2)	
+79201a5ef7	vnavmesh/Debug/DebugGameCollision.cs	220	preserve	-	Scene {0}: {1} colliders, {2} loading, streaming={3}###scene_{4}			debug data tree: struct fields and values
+91600c99c1	vnavmesh/Debug/DebugGameCollision.cs	232	preserve	-	Quadtree {0}: {1} levels ([{2}, {3}]x[{4}, {5}], leaf {6}x{7}), {8} nodes###tree_{9}			debug data tree: struct fields and values
+cd33318d99	vnavmesh/Debug/DebugGameCollision.cs	240	preserve	-	Level {0}, {1}x{2} cells ({3} nodes starting at {4})			debug data tree: struct fields and values
+f9791668fa	vnavmesh/Debug/DebugGameCollision.cs	254	preserve	-	[{0}, {1}] ([{2}x{3}]-[{4}x{5}])###node_{6}_{7}			debug data tree: struct fields and values
+83f0bb5c04	vnavmesh/Debug/DebugGameCollision.cs	272	preserve	-	Scene {0}: raycasts			debug data tree: struct fields and values
+a84d6c2082	vnavmesh/Debug/DebugGameCollision.cs	280	preserve	-	Mouse is outside window	Mouse=滑鼠#Addon:4013:0		debug data tree: struct fields and values
+71e26ed860	vnavmesh/Debug/DebugGameCollision.cs	288	preserve	-	Raycast: {0} + {1} = {2}			debug data tree: struct fields and values
+87e939075b	vnavmesh/Debug/DebugGameCollision.cs	292	preserve	-	Normal: {0} (slope={1})			debug data tree: struct fields and values
+57deb1afc0	vnavmesh/Debug/DebugGameCollision.cs	293	preserve	-	Material: {0:X}	Material=必要素材#Addon:10372:0		debug data tree: struct fields and values
+5cb09bb601	vnavmesh/Debug/DebugGameCollision.cs	296	preserve	-	Vertices: {0}, {1}, {2}			debug data tree: struct fields and values
+6f3a3d1fa9	vnavmesh/Debug/DebugGameCollision.cs	303	preserve	-	Raycast: N/A			debug data tree: struct fields and values
+b5c2f7365f	vnavmesh/Debug/DebugGameCollision.cs	317	preserve	-	Mouse pos: screen={0}, clip={1}, dir={2}	Mouse=滑鼠#Addon:4013:0;clip=卡 GCD#glossary		debug data tree: struct fields and values
+e7b775cdfb	vnavmesh/Debug/DebugGameCollision.cs	340	preserve	-	raycast, global visit			debug data tree: struct fields and values
+fa6bd2eb8d	vnavmesh/Debug/DebugGameCollision.cs	340	preserve	-	raycast			debug data tree: struct fields and values
+4908ecf766	vnavmesh/Debug/DebugGameCollision.cs	340	preserve	-	global visit			debug data tree: struct fields and values
+ebe4818b1b	vnavmesh/Debug/DebugGameCollision.cs	340	preserve	-	none			debug data tree: struct fields and values
+02314cb044	vnavmesh/Debug/DebugGameCollision.cs	353	preserve	-	{0} {1:X}, layers={2:X8}, layout-id={3:X16}, refs={4}, material={5:X}/{6:X}, flags={7}###{8:X}			debug data tree: struct fields and values
+d12e7f9fd6	vnavmesh/Debug/DebugGameCollision.cs	354	internal-id	-				
+6dfd37449e	vnavmesh/Debug/DebugGameCollision.cs	364	preserve	-	Raw flags: {0:X}			debug data tree: struct fields and values
+7a0c8a8580	vnavmesh/Debug/DebugGameCollision.cs	372	preserve	-	Path: {0}/{1}			debug data tree: struct fields and values
+409f96997b	vnavmesh/Debug/DebugGameCollision.cs	373	preserve	-	Streamed: [{0:f3}x{1:f3}] - [{2:f3}x{3:f3}]			debug data tree: struct fields and values
+059d443418	vnavmesh/Debug/DebugGameCollision.cs	374	preserve	-	Loaded: {0} ({1} meshes load in progress)			debug data tree: struct fields and values
+aa3f189169	vnavmesh/Debug/DebugGameCollision.cs	378	preserve	-	Header: meshes={0}, u={1:f3} {2:f3} {3:f3} {4:f3} {5:f3} {6:f3} {7:f3}			debug data tree: struct fields and values
+89e9ce3fd3	vnavmesh/Debug/DebugGameCollision.cs	384	preserve	-	Mesh {0}: file=tr{1:d4}.pcb, bounds={2} == {3:X}###mesh_{4}			debug data tree: struct fields and values
+4be3a488e0	vnavmesh/Debug/DebugGameCollision.cs	399	preserve	-	Translation: {0}			debug data tree: struct fields and values
+fe84ec0b28	vnavmesh/Debug/DebugGameCollision.cs	400	preserve	-	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		debug data tree: struct fields and values
+b713a183d0	vnavmesh/Debug/DebugGameCollision.cs	401	preserve	-	Scale: {0}			debug data tree: struct fields and values
+0a855b1032	vnavmesh/Debug/DebugGameCollision.cs	402	preserve	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug data tree: struct fields and values
+31b6c80614	vnavmesh/Debug/DebugGameCollision.cs	403	preserve	-	InvWorld			
+ae0821b53c	vnavmesh/Debug/DebugGameCollision.cs	409	preserve	-	Translation: {0}			debug data tree: struct fields and values
+b2209d2ef9	vnavmesh/Debug/DebugGameCollision.cs	410	preserve	-	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		debug data tree: struct fields and values
+d1e094def6	vnavmesh/Debug/DebugGameCollision.cs	411	preserve	-	Scale: {0}			debug data tree: struct fields and values
+acfd17dff7	vnavmesh/Debug/DebugGameCollision.cs	412	preserve	-	Radius: {0:f3}	Radius=範圍#Addon:710:0		debug data tree: struct fields and values
+f91533906b	vnavmesh/Debug/DebugGameCollision.cs	413	preserve	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug data tree: struct fields and values
+841c715ab1	vnavmesh/Debug/DebugGameCollision.cs	414	preserve	-	InvWorld			
+5eb8516731	vnavmesh/Debug/DebugGameCollision.cs	420	preserve	-	Translation: {0}			debug data tree: struct fields and values
+cda3417eac	vnavmesh/Debug/DebugGameCollision.cs	421	preserve	-	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		debug data tree: struct fields and values
+c409a24fc7	vnavmesh/Debug/DebugGameCollision.cs	422	preserve	-	Scale: {0}			debug data tree: struct fields and values
+611b8abac4	vnavmesh/Debug/DebugGameCollision.cs	423	preserve	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug data tree: struct fields and values
+d48155e4dc	vnavmesh/Debug/DebugGameCollision.cs	424	preserve	-	InvWorld			
+51508df758	vnavmesh/Debug/DebugGameCollision.cs	431	preserve	-	Normal: {0:f3}			debug data tree: struct fields and values
+74f539bd19	vnavmesh/Debug/DebugGameCollision.cs	432	preserve	-	Translation: {0}			debug data tree: struct fields and values
+89a236bac7	vnavmesh/Debug/DebugGameCollision.cs	433	preserve	-	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		debug data tree: struct fields and values
+a6875be41a	vnavmesh/Debug/DebugGameCollision.cs	434	preserve	-	Scale: {0}			debug data tree: struct fields and values
+53feb3598e	vnavmesh/Debug/DebugGameCollision.cs	435	preserve	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug data tree: struct fields and values
+3d056550c3	vnavmesh/Debug/DebugGameCollision.cs	436	preserve	-	InvWorld			
+eb20168982	vnavmesh/Debug/DebugGameCollision.cs	442	preserve	-	Layout instance:	Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;Layout=規劃#Addon:6237:0;instance=分線#glossary		debug data tree: struct fields and values
+6f52d8eb16	vnavmesh/Debug/DebugGameCollision.cs	448	preserve	-	Translation: {0}			debug data tree: struct fields and values
+9c17a6dc56	vnavmesh/Debug/DebugGameCollision.cs	449	preserve	-	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		debug data tree: struct fields and values
+4483acd9f6	vnavmesh/Debug/DebugGameCollision.cs	450	preserve	-	Scale: {0}			debug data tree: struct fields and values
+4d14db91b0	vnavmesh/Debug/DebugGameCollision.cs	451	preserve	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug data tree: struct fields and values
+46fb5682dd	vnavmesh/Debug/DebugGameCollision.cs	452	preserve	-	InvWorld			
+532122aca0	vnavmesh/Debug/DebugGameCollision.cs	453	preserve	-	Bounding sphere: {0}			debug data tree: struct fields and values
+9ca99e86cf	vnavmesh/Debug/DebugGameCollision.cs	455	preserve	-	Bounding box: {0}			debug data tree: struct fields and values
+da2a65d7b0	vnavmesh/Debug/DebugGameCollision.cs	457	preserve	-	Total size: {0} prims, {1} nodes			debug data tree: struct fields and values
+6af537fab8	vnavmesh/Debug/DebugGameCollision.cs	458	preserve	-	Mesh type: {0} {1}			debug data tree: struct fields and values
+6f5de1ef17	vnavmesh/Debug/DebugGameCollision.cs	458	preserve	-	simple			debug data tree: struct fields and values
+10489e6546	vnavmesh/Debug/DebugGameCollision.cs	458	preserve	-	PCB in-memory			debug data tree: struct fields and values
+cfdfea2918	vnavmesh/Debug/DebugGameCollision.cs	458	preserve	-	PCB from file			debug data tree: struct fields and values
+88b3dbcb68	vnavmesh/Debug/DebugGameCollision.cs	458	preserve	-				
+c9945882b4	vnavmesh/Debug/DebugGameCollision.cs	458	preserve	-	(loading)			debug data tree: struct fields and values
+52382ca23c	vnavmesh/Debug/DebugGameCollision.cs	463	preserve	-	Root			debug data tree: struct fields and values
+9facd96498	vnavmesh/Debug/DebugGameCollision.cs	477	preserve	-	Header: {0:X16}			debug data tree: struct fields and values
+b8cd97a7a3	vnavmesh/Debug/DebugGameCollision.cs	478	preserve	-	AABB: {0}			debug data tree: struct fields and values
+920f070272	vnavmesh/Debug/DebugGameCollision.cs	482	preserve	-	Vertices: {0}+{1}			debug data tree: struct fields and values
+26b54d16fa	vnavmesh/Debug/DebugGameCollision.cs	488	preserve	-	[{0}] ({1}): {2}			
+1b068663be	vnavmesh/Debug/DebugGameCollision.cs	494	preserve	-	Primitives: {0}			debug data tree: struct fields and values
+246c0f7d64	vnavmesh/Debug/DebugGameCollision.cs	499	preserve	-	[{0}]: {1}x{2}x{3}, material={4:X8}			debug data tree: struct fields and values
+ccf09ac0e6	vnavmesh/Debug/DebugGameCollision.cs	503	preserve	-	Child 1 (+{0})			debug data tree: struct fields and values
+9c958d02a4	vnavmesh/Debug/DebugGameCollision.cs	504	preserve	-	Child 2 (+{0})			debug data tree: struct fields and values
+99c5c4a95c	vnavmesh/Debug/DebugGameCollision.cs	511	preserve	-	Resource: {0:X} '{1}'			debug data tree: struct fields and values
+a4f7a12281	vnavmesh/Debug/DebugGameCollision.cs	515	preserve	-	Resource: null			debug data tree: struct fields and values
+ebe8be9f07	vnavmesh/Debug/DebugGameCollision.cs	703	preserve	-	[{0:f3}, {1:f3}, {2:f3}] R{3:f3}			
+0f00300206	vnavmesh/Debug/DebugGameCollision.cs	704	preserve	-	[{0:f3}, {1:f3}, {2:f3}]			
+5a9cfae3db	vnavmesh/Debug/DebugGameCollision.cs	705	preserve	-	{0} - {1}			
+356596c951	vnavmesh/Debug/DebugGameCollision.cs	709	preserve	-	{0} R0: {1}			
+45b5702839	vnavmesh/Debug/DebugGameCollision.cs	710	preserve	-	{0} R1: {1}			
+5ad31b0836	vnavmesh/Debug/DebugGameCollision.cs	711	preserve	-	{0} R2: {1}			
+f1ce9ed37c	vnavmesh/Debug/DebugGameCollision.cs	712	preserve	-	{0} R3: {1}			
+86032efdf1	vnavmesh/Debug/DebugGameCollision.cs	721	translate	P2	Layer {0}		圖層 {0}	
+66c856d117	vnavmesh/Debug/DebugGameCollision.cs	729	translate	P2	Flag: raycast	!flag=旗標#glossary	旗標：射線檢測	
+dcdc22ebce	vnavmesh/Debug/DebugGameCollision.cs	733	translate	P2	Flag: global visit	!flag=旗標#glossary	旗標：全域造訪	
+1e46c4603f	vnavmesh/Debug/DebugGameCollision.cs	741	log	-	Raycast: layer={0:X}, algo={1}, origin={2}, dir={3}, maxnorm={4}, maxdist={5}, filter={6:X}/{7:X}			
+0cf8aa69b0	vnavmesh/Debug/DebugLayout.cs	38	preserve	-				
+fed3392f07	vnavmesh/Debug/DebugLayout.cs	55	preserve	-	Territory {0}			debug data tree: struct fields and values
+2eccc3b67b	vnavmesh/Debug/DebugLayout.cs	55	internal-id	-	bg/{0}.lvb			file path
+35b97617f5	vnavmesh/Debug/DebugLayout.cs	104	preserve	-	{0} {1} L{2:X4} I{3:X8}.{4:X8} ({5:X2}) = {6:X}, pool-idx={7}, prefab-index={8}, nesting={9}, u29low={10}, u29hi={11}, flags={12:X2} {13:X2}###{14}			debug data tree: struct fields and values
+d7e34f4c4a	vnavmesh/Debug/DebugLayout.cs	108	preserve	-	Primary: {0} '{1}'			debug data tree: struct fields and values
+131234eefa	vnavmesh/Debug/DebugLayout.cs	109	preserve	-	Secondary: {0} '{1}'			debug data tree: struct fields and values
+8484868e60	vnavmesh/Debug/DebugLayout.cs	110	preserve	-	Translation: {0}			debug data tree: struct fields and values
+c2713c8d2a	vnavmesh/Debug/DebugLayout.cs	111	preserve	-	Rotation: {0}	Rotation=切換顯示的幣種#Addon:5769:0;Rotation=旋轉#Addon:14712:0		debug data tree: struct fields and values
+669a17dd5f	vnavmesh/Debug/DebugLayout.cs	112	preserve	-	Scale: {0}			debug data tree: struct fields and values
+d709fd39d0	vnavmesh/Debug/DebugLayout.cs	113	preserve	-	Graphics: {0:X}	Graphics=圖像#Addon:4012:0		debug data tree: struct fields and values
+68275bf9ab	vnavmesh/Debug/DebugLayout.cs	114	preserve	-	Collider: {0:X} (loaded={1}, active={2})			debug data tree: struct fields and values
+46a814eae3	vnavmesh/Debug/DebugLayout.cs	115	preserve	-	Want to be active: {0}			debug data tree: struct fields and values
+9afebb92df	vnavmesh/Debug/DebugLayout.cs	120	preserve	-	Gfx obj: {0:X}			debug data tree: struct fields and values
+80520c3823	vnavmesh/Debug/DebugLayout.cs	121	preserve	-	Collider: {0:X} ({1:X8} / {2:X8})			debug data tree: struct fields and values
+14e0f47bc9	vnavmesh/Debug/DebugLayout.cs	128	preserve	-	Collider path: {0}			debug data tree: struct fields and values
+398b83d2f2	vnavmesh/Debug/DebugLayout.cs	139	preserve	-	Shape data:			debug data tree: struct fields and values
+66b0d329fc	vnavmesh/Debug/DebugLayout.cs	144	preserve	-	Collision material: {0:X8}{1:X8} / {2:X8}{3:X8}			debug data tree: struct fields and values
+4b5554f1dd	vnavmesh/Debug/DebugLayout.cs	150	preserve	-	Resource: {0}			debug data tree: struct fields and values
+9495e6e2dc	vnavmesh/Debug/DebugLayout.cs	150	preserve	-	<null>			debug data tree: struct fields and values
+f86bfed5fd	vnavmesh/Debug/DebugLayout.cs	151	preserve	-	Flags: {0:X8} {1:X8}			debug data tree: struct fields and values
+dcd3441679	vnavmesh/Debug/DebugLayout.cs	152	preserve	-	Instances ({0})###instances	Instances=任務內#Addon:7959:0		debug data tree: struct fields and values
+58a50ab3e9	vnavmesh/Debug/DebugLayout.cs	159	preserve	-	[{0}]			
+c11df14dbe	vnavmesh/Debug/DebugLayout.cs	179	preserve	-	Type: {0} (pcb={1:X} '{2}')			debug data tree: struct fields and values
+50062a38c1	vnavmesh/Debug/DebugLayout.cs	179	preserve	-				
+8b16c02064	vnavmesh/Debug/DebugLayout.cs	180	preserve	-	Layer: {0:X} (is-43h={1})			debug data tree: struct fields and values
+e34e04c18f	vnavmesh/Debug/DebugLayout.cs	181	preserve	-	Material: {0:X8}{1:X8}/{2:X8}{3:X8}	Material=必要素材#Addon:10372:0		debug data tree: struct fields and values
+0ec474725b	vnavmesh/Debug/DebugLayout.cs	182	preserve	-	Misc: active-by-default={0}			debug data tree: struct fields and values
+902a656cae	vnavmesh/Debug/DebugLayout.cs	190	preserve	-	{0} {1:X}{2} {3}###{4}_{5:X}			
+daf5d486b0	vnavmesh/Debug/DebugLayout.cs	190	preserve	-	 (owner={0:X}, id={1:X})			debug data tree: struct fields and values
+db16de0137	vnavmesh/Debug/DebugLayout.cs	190	preserve	-				
+2e0f29d4dc	vnavmesh/Debug/DebugLayout.cs	227	preserve	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		debug data tree: struct fields and values
+b490ed6dd4	vnavmesh/Debug/DebugLayout.cs	227	preserve	-	t={0}ms			debug data tree: struct fields and values
+bad4faf261	vnavmesh/Debug/DebugLayout.cs	231	preserve	-	Global			debug data tree: struct fields and values
+2dc5288249	vnavmesh/Debug/DebugLayout.cs	232	preserve	-	Active			debug data tree: struct fields and values
+b4f9cdacf5	vnavmesh/Debug/DebugLayout.cs	236	preserve	-	Loaded layouts: {0}###loaded			debug data tree: struct fields and values
+c6fd78285a	vnavmesh/Debug/DebugLayout.cs	242	preserve	-	Terr {0} (lvb crc={1:X})			debug data tree: struct fields and values
+27a6da3cab	vnavmesh/Debug/DebugLayout.cs	261	preserve	-	{0} layout			debug data tree: struct fields and values
+e951d0e295	vnavmesh/Debug/DebugLayout.cs	261	preserve	-				
+5d70778303	vnavmesh/Debug/DebugLayout.cs	265	preserve	-	Init state: {0}			debug data tree: struct fields and values
+9070c20cf4	vnavmesh/Debug/DebugLayout.cs	266	preserve	-	Init args: type={0}, terrType={1}, cfc={2}, filter-key={3:X}			debug data tree: struct fields and values
+1ce091199b	vnavmesh/Debug/DebugLayout.cs	267	preserve	-	Festivals: status={0} [{1}]			debug data tree: struct fields and values
+235ce89b36	vnavmesh/Debug/DebugLayout.cs	268	preserve	-	Streaming mgr: {0:X}			debug data tree: struct fields and values
+d5b4566e98	vnavmesh/Debug/DebugLayout.cs	269	preserve	-	Env mgr: {0:X}			debug data tree: struct fields and values
+bc8ab5c65a	vnavmesh/Debug/DebugLayout.cs	270	preserve	-	OBSet mgr: {0:X}			debug data tree: struct fields and values
+a6f3b5a57f	vnavmesh/Debug/DebugLayout.cs	271	preserve	-	Streaming params: force-update={0}, skip-terrain-coll={1}			debug data tree: struct fields and values
+f4a66aa6c7	vnavmesh/Debug/DebugLayout.cs	272	preserve	-	Streaming origin: forced={0}, last={1}, type={2}			debug data tree: struct fields and values
+5aafc6b930	vnavmesh/Debug/DebugLayout.cs	273	preserve	-	Last-update: time={0:f3}, flip={1}			debug data tree: struct fields and values
+10c18f2696	vnavmesh/Debug/DebugLayout.cs	276	preserve	-	Resources	Resources=開拓素材#Addon:14334:0		debug data tree: struct fields and values
+2856936b69	vnavmesh/Debug/DebugLayout.cs	280	preserve	-	LVB			debug data tree: struct fields and values
+0c504b8791	vnavmesh/Debug/DebugLayout.cs	281	preserve	-	SVB			debug data tree: struct fields and values
+c304d15576	vnavmesh/Debug/DebugLayout.cs	282	preserve	-	LCB			debug data tree: struct fields and values
+c75599b9f2	vnavmesh/Debug/DebugLayout.cs	283	preserve	-	UWB			debug data tree: struct fields and values
+fea954bc87	vnavmesh/Debug/DebugLayout.cs	286	preserve	-	LGB {0}			debug data tree: struct fields and values
+7bad83d7be	vnavmesh/Debug/DebugLayout.cs	290	preserve	-	Terrain ({0})###terrains	Terrain=可選探索目的地#Addon:14343:0		debug data tree: struct fields and values
+6e5d0840f6	vnavmesh/Debug/DebugLayout.cs	296	preserve	-	{0:X8} = {1:X}, path={2}, coll={3:X}			debug data tree: struct fields and values
+9fc1ae3468	vnavmesh/Debug/DebugLayout.cs	302	preserve	-	Layers ({0})###layers			debug data tree: struct fields and values
+ea31ed6ca2	vnavmesh/Debug/DebugLayout.cs	308	preserve	-	{0:X4}			
+ee39982ecf	vnavmesh/Debug/DebugLayout.cs	312	preserve	-	Instances ({0} types)###insts	Instances=任務內#Addon:7959:0		debug data tree: struct fields and values
+04e150d2a2	vnavmesh/Debug/DebugLayout.cs	318	preserve	-	{0} ({1} instances)##{2}			debug data tree: struct fields and values
+898e83d9bc	vnavmesh/Debug/DebugLayout.cs	323	preserve	-	{0:X8}.{1:X8}			
+04071be603	vnavmesh/Debug/DebugLayout.cs	330	preserve	-	Paths ({0})###paths	Paths=道路#Addon:15243:0		debug data tree: struct fields and values
+a50f883cef	vnavmesh/Debug/DebugLayout.cs	336	preserve	-	{0:X8} = [{1}] {2}			
+e937a24830	vnavmesh/Debug/DebugLayout.cs	340	preserve	-	Analytic shapes ({0})###shapes			debug data tree: struct fields and values
+9d2e9059d0	vnavmesh/Debug/DebugLayout.cs	346	preserve	-	{0:X8} =			
+17d74e01f1	vnavmesh/Debug/DebugLayout.cs	351	preserve	-	Filters ({0})	Filters=分類#Addon:7542:0;Filters=顯示設定#Addon:13315:0;Filters=篩選#Addon:16781:0		debug data tree: struct fields and values
+f04e94aa8b	vnavmesh/Debug/DebugLayout.cs	358	preserve	-	{0:X} = terr={1} cfc={2}{3}			debug data tree: struct fields and values
+b75af09646	vnavmesh/Debug/DebugLayout.cs	358	preserve	-	 (active)			debug data tree: struct fields and values
+11103ce6d3	vnavmesh/Debug/DebugLayout.cs	358	preserve	-				
+e26a744584	vnavmesh/Debug/DebugLayout.cs	366	preserve	-				
+051b49d0b9	vnavmesh/Debug/DebugLayout.cs	367	preserve	-	[{0}] LG{1}, festival={2}/{3}, flags={4:X}{5}, {6} instances == {7:X}			debug data tree: struct fields and values
+d0e65701fe	vnavmesh/Debug/DebugLayout.cs	372	preserve	-	{0:X8}			
+73219dd979	vnavmesh/Debug/DebugLayout.cs	400	preserve	-	Strings ({0}, {1} nulls)###strings			debug data tree: struct fields and values
+a0e0e40efe	vnavmesh/Debug/DebugLayout.cs	404	preserve	-	[{0}] {1}			
+36770d5aac	vnavmesh/Debug/DebugLayout.cs	410	preserve	-	{0}: null			debug data tree: struct fields and values
+c26b3f2369	vnavmesh/Debug/DebugLayout.cs	412	preserve	-	{0}: {1}			
+e9cb425eed	vnavmesh/Debug/DebugLayout.cs	417	preserve	-	{0}: '{1}'			
+88d41ba980	vnavmesh/Debug/DebugLayout.cs	431	preserve	-	{0}{1}{2}{3} (size={4}): {5} sections			debug data tree: struct fields and values
+116182398c	vnavmesh/Debug/DebugLayout.cs	437	preserve	-	{0}{1}{2}{3} (size={4})			debug data tree: struct fields and values
+6ab158bee9	vnavmesh/Debug/DebugLayout.cs	442	preserve	-	{0}: unknown			debug data tree: struct fields and values
+9bde4eb26b	vnavmesh/Debug/DebugLayout.cs	449	preserve	-	{0}: general at +{1}			debug data tree: struct fields and values
+871534708a	vnavmesh/Debug/DebugLayout.cs	453	preserve	-	Have layer groups: {0}			debug data tree: struct fields and values
+f23f41fae8	vnavmesh/Debug/DebugLayout.cs	454	preserve	-	Terrain: {0}	Terrain=可選探索目的地#Addon:14343:0		debug data tree: struct fields and values
+00fa3d6ae4	vnavmesh/Debug/DebugLayout.cs	455	preserve	-	Env spaces: {0} at +{1}			debug data tree: struct fields and values
+c0da08f7e7	vnavmesh/Debug/DebugLayout.cs	456	preserve	-	Sky visibility: {0}			debug data tree: struct fields and values
+af7cb1c651	vnavmesh/Debug/DebugLayout.cs	457	preserve	-	LCB: {0} (uw={1})			debug data tree: struct fields and values
+a944997278	vnavmesh/Debug/DebugLayout.cs	458	preserve	-	Embedded layer groups ({0} at +{1})			debug data tree: struct fields and values
+f34eb1c2c2	vnavmesh/Debug/DebugLayout.cs	468	preserve	-	Layer group resources ({0} at +{1})			debug data tree: struct fields and values
+520a2296f0	vnavmesh/Debug/DebugLayout.cs	474	preserve	-	Layer group {0}			debug data tree: struct fields and values
+19e74cb7f0	vnavmesh/Debug/DebugLayout.cs	482	preserve	-	Filters ({0} at +{1}+{2})	Filters=分類#Addon:7542:0;Filters=顯示設定#Addon:13315:0;Filters=篩選#Addon:16781:0		debug data tree: struct fields and values
+7258a8f5be	vnavmesh/Debug/DebugLayout.cs	488	preserve	-				
+bb47cdb293	vnavmesh/Debug/DebugLayout.cs	489	preserve	-	[{0:X}] = terr={1} cfc={2}{3}			debug data tree: struct fields and values
+b05e28f935	vnavmesh/Debug/DebugLayout.cs	499	preserve	-	{0}: {1} '{2}', {3} layers at +{4}			debug data tree: struct fields and values
+de86187a6a	vnavmesh/Debug/DebugLayout.cs	507	preserve	-	{0} [{1}]			
+8d44083014	vnavmesh/Debug/DebugLayout.cs	507	preserve	-	{0:X}			
+9fba7437a0	vnavmesh/Debug/DebugLayout.cs	507	preserve	-	<none>			debug data tree: struct fields and values
+f41c0e2db7	vnavmesh/Debug/DebugLayout.cs	509	preserve	-				
+89b8fe4045	vnavmesh/Debug/DebugLayout.cs	510	preserve	-	[{0:X4}] '{1}': festival={2}/{3}, filter={4}, {5} instances at +{6}{7}, offset=+{8}+{9}			debug data tree: struct fields and values
+16cbc00380	vnavmesh/Debug/DebugLayout.cs	516	preserve	-				
+dbc4779591	vnavmesh/Debug/DebugLayout.cs	517	preserve	-	[{0:X}] '{1}': type={2}{3}, trans={4}, rot={5}, scale={6}, offset=+{7}+{8}			debug data tree: struct fields and values
+3c4ab7997a	vnavmesh/Debug/DebugLayout.cs	524	preserve	-	Mdl: {0}			debug data tree: struct fields and values
+8511f9f247	vnavmesh/Debug/DebugLayout.cs	525	preserve	-	Pcb: {0}			debug data tree: struct fields and values
+da4716e743	vnavmesh/Debug/DebugLayout.cs	526	preserve	-	Collider type: {0}			debug data tree: struct fields and values
+287a219e11	vnavmesh/Debug/DebugLayout.cs	527	preserve	-	Material: {0:X8}{1:X8}/{2:X8}{3:X8}	Material=必要素材#Addon:10372:0		debug data tree: struct fields and values
+0ecbf4555a	vnavmesh/Debug/DebugLayout.cs	529	preserve	-	Shape data: +{0}			debug data tree: struct fields and values
+26899b5d3e	vnavmesh/Debug/DebugLayout.cs	534	preserve	-	Type: {0}			debug data tree: struct fields and values
+8c3d99623e	vnavmesh/Debug/DebugLayout.cs	535	preserve	-	Material: {0:X} / {1:X}	Material=必要素材#Addon:10372:0		debug data tree: struct fields and values
+645dbc400f	vnavmesh/Debug/DebugLayout.cs	536	preserve	-	Transform: {0} {1} {2}			debug data tree: struct fields and values
+53731306f9	vnavmesh/Debug/DebugLayout.cs	537	preserve	-	Bounds: {0}			debug data tree: struct fields and values
+1f3f533540	vnavmesh/Debug/DebugLayout.cs	545	preserve	-	Path			debug data tree: struct fields and values
+3479dae00c	vnavmesh/Debug/DebugLayout.cs	550	preserve	-	Type: {0}			debug data tree: struct fields and values
+f2e2d92fc7	vnavmesh/Debug/DebugLayout.cs	551	preserve	-	Material: {0:X8}{1:X8}/{2:X8}{3:X8}	Material=必要素材#Addon:10372:0		debug data tree: struct fields and values
+66ff9d0ccf	vnavmesh/Debug/DebugLayout.cs	552	preserve	-	Misc: active={0}, layer43h={1}			debug data tree: struct fields and values
+434333365c	vnavmesh/Debug/DebugLayout.cs	554	preserve	-	Pcb: {0}			debug data tree: struct fields and values
+a968c5f477	vnavmesh/Debug/DebugLayout.cs	574	preserve	-	Comparison: Territory {0}/{1} '{2}'###comparison			debug data tree: struct fields and values
+256ed5034c	vnavmesh/Debug/DebugLayout.cs	578	internal-id	-	bg/{0}.lvb			file path
+390c257d6a	vnavmesh/Debug/DebugLayout.cs	585	translate	P2	Group by layer group		依圖層群組分組	
+585bed139b	vnavmesh/Debug/DebugLayout.cs	586	translate	P2	Group by layer		依圖層分組	
+6f1e1c1d90	vnavmesh/Debug/DebugLayout.cs	587	translate	P2	Group by instance type	!instance=分線#glossary	依實例類型分組	
+32ae3597ba	vnavmesh/Debug/DebugLayout.cs	588	translate	P2	Group by material		依材質分組	
+68fc6296b3	vnavmesh/Debug/DebugLayout.cs	589	translate	P2	Filter by ID	!ID=編號#Addon:1897:0	依 ID 過濾	
+7d72bce0c7	vnavmesh/Debug/DebugLayout.cs	636	log	-	Prefab {0:X} has {1} layer group resources			
+077ebd6240	vnavmesh/Debug/DebugLayout.cs	640	log	-	Prefab {0:X} has {1} embedded layer groups			
+2afba7c116	vnavmesh/Debug/DebugLayout.cs	646	log	-	Prefab {0:X} has {1} layers			
+1b8a27d819	vnavmesh/Debug/DebugLayout.cs	660	log	-	Duplicate instances with key {0:X16}			
+3832fee652	vnavmesh/Debug/DebugLayout.cs	697	preserve	-	Layer group {0}			debug data tree: struct fields and values
+f9e14ce037	vnavmesh/Debug/DebugLayout.cs	716	preserve	-	Layer {0:X}			debug data tree: struct fields and values
+f08a7d4e3d	vnavmesh/Debug/DebugLayout.cs	735	preserve	-	Type {0}			debug data tree: struct fields and values
+2908a1f9a8	vnavmesh/Debug/DebugLayout.cs	755	preserve	-	{0:X}/{1:X}			
+f9475bb9df	vnavmesh/Debug/DebugLayout.cs	758	preserve	-	Material {0}	Material=必要素材#Addon:10372:0		debug data tree: struct fields and values
+9e6fddc155	vnavmesh/Debug/DebugLayout.cs	773	preserve	-	{0} {1:X8}.{2:X8} L{3:X4} LG{4:X}: in-file={5}, in-game={6:X}, coll={7:X}###{8:X}.{9:X}			debug data tree: struct fields and values
+c5866c0a25	vnavmesh/Debug/DebugLayout.cs	800	preserve	-	Game			debug data tree: struct fields and values
+d662e1d38b	vnavmesh/Debug/DebugLayout.cs	806	preserve	-				
+6c6de23836	vnavmesh/Debug/DebugLayout.cs	807	preserve	-	{0} [{1}] {2}{3} trans=[{4} {5} {6}] bb=[{7}-{8}], mat={9:X}/{10:X}			debug data tree: struct fields and values
+e045c16495	vnavmesh/Debug/DebugNavmeshCustom.cs	93	log	-	[navmesh] extract from scene			
+a15bf60d37	vnavmesh/Debug/DebugNavmeshCustom.cs	96	log	-	[navmesh] schedule async build			
+36485ccf94	vnavmesh/Debug/DebugNavmeshCustom.cs	134	log	-	running customization code			
+3c844e3b55	vnavmesh/Debug/DebugNavmeshCustom.cs	139	log	-	navmesh build time: {0}ms			
+2dde3415c6	vnavmesh/Debug/DebugNavmeshCustom.cs	144	log	-	Error building navmesh: {0}			
+dd69702f69	vnavmesh/Debug/DebugNavmeshCustom.cs	201	translate	P2	Navmesh properties		Navmesh 屬性	
+e7c072773c	vnavmesh/Debug/DebugNavmeshCustom.cs	205	translate	P2	Support flying	!Support=服務#Addon:1133:0	支援飛行	
+3655a52a0e	vnavmesh/Debug/DebugNavmeshCustom.cs	206	translate	P2	Load existing territory customization		載入現有的區域自訂	
+06d14afca8	vnavmesh/Debug/DebugNavmeshCustom.cs	213	translate	P2	Rebuild navmesh		重新建置 navmesh	
+63d145117d	vnavmesh/Debug/DebugNavmeshCustom.cs	219	translate	P2	Rebuild scene extract only		僅重新建置場景擷取	
+948c17605f	vnavmesh/Debug/DebugNavmeshCustom.cs	225	translate	P2	State: {0}		狀態：{0}	
+e44648fedf	vnavmesh/Debug/DebugNavmeshCustom.cs	231	preserve	-	X			
+03d31928c7	vnavmesh/Debug/DebugNavmeshCustom.cs	232	preserve	-	Y			
+c06e93d978	vnavmesh/Debug/DebugNavmeshCustom.cs	233	preserve	-	Z			
+a5085587b6	vnavmesh/Debug/DebugNavmeshCustom.cs	234	translate	P2	Pathfind		尋路	
+99a340dd64	vnavmesh/Debug/DebugNavmeshCustom.cs	243	preserve	-	Player tile: {0}x{1}	Player=玩家#Addon:973:0		debug data tree: struct fields and values
+e204b278ca	vnavmesh/Debug/DebugNavmeshCustom.cs	250	preserve	-	Intermediates			debug data tree: struct fields and values
+47456bb71b	vnavmesh/Debug/DebugNavmeshCustom.cs	254	preserve	-	Global			debug data tree: struct fields and values
+6da94027b0	vnavmesh/Debug/DebugNavmeshCustom.cs	259	preserve	-	Old: {0:f3}			debug data tree: struct fields and values
+3af95e8951	vnavmesh/Debug/DebugNavmeshCustom.cs	260	preserve	-	New: {0:f3}			debug data tree: struct fields and values
+71c1a06c8d	vnavmesh/Debug/DebugNavmeshCustom.cs	261	preserve	-	Match: {0}			debug data tree: struct fields and values
+56b43d09cd	vnavmesh/Debug/DebugNavmeshCustom.cs	273	preserve	-	Tile {0}x{1}			debug data tree: struct fields and values
+6cbd25adf3	vnavmesh/Debug/DebugNavmeshCustom.cs	292	preserve	-	HF comparison			debug data tree: struct fields and values
+6bb9cf1357	vnavmesh/Debug/DebugNavmeshCustom.cs	297	preserve	-	Old: {0:f3}			debug data tree: struct fields and values
+7759ad78e6	vnavmesh/Debug/DebugNavmeshCustom.cs	298	preserve	-	New: {0:f3}			debug data tree: struct fields and values
+c46fce2947	vnavmesh/Debug/DebugNavmeshCustom.cs	299	preserve	-	Match: {0}			debug data tree: struct fields and values
+41a48498c5	vnavmesh/Debug/DebugNavmeshCustom.cs	307	preserve	-	Detour navmesh			debug data tree: struct fields and values
+f12005e87b	vnavmesh/Debug/DebugNavmeshCustom.cs	309	translate	P2	Loaded mesh replaced with custom build, check Navmesh Manager tab		已用自訂建置取代載入的網格，請查看 Navmesh 管理器分頁	
+df56792038	vnavmesh/Debug/DebugNavmeshManager.cs	51	translate	P2	Reload		重新載入	
+58ccec8fdd	vnavmesh/Debug/DebugNavmeshManager.cs	54	translate	P2	Rebuild		重新建置	
+8b69bf7ada	vnavmesh/Debug/DebugNavmeshManager.cs	59	translate	P2	Num pathfinding tasks: {0} in progress, {1} queued		尋路工作數：{0} 進行中，{1} 排隊中	
+1b21c91324	vnavmesh/Debug/DebugNavmeshManager.cs	66	translate	P2	Player pos: {0}	Player=玩家#Addon:973:0	玩家位置：{0}	
+a8f13262a5	vnavmesh/Debug/DebugNavmeshManager.cs	67	translate	P2	Set target to current pos		將目標設為目前位置	
+68dabc3cb4	vnavmesh/Debug/DebugNavmeshManager.cs	70	translate	P2	Set target to target pos		將目標設為目標的位置	
+559f00fb84	vnavmesh/Debug/DebugNavmeshManager.cs	73	translate	P2	Set target to flag position	flag=旗標#glossary	將目標設為旗標位置	
+c68033fdea	vnavmesh/Debug/DebugNavmeshManager.cs	76	translate	P2	Current target: {0}		目前目標：{0}	
+4ae3ca101a	vnavmesh/Debug/DebugNavmeshManager.cs	78	translate	P2	Export bitmap		匯出點陣圖	
+d82033d02d	vnavmesh/Debug/DebugNavmeshManager.cs	81	translate	P2	Allow movement		允許移動	
+af071aa75b	vnavmesh/Debug/DebugNavmeshManager.cs	82	translate	P2	Use raycasts		使用射線檢測	
+42e72085e4	vnavmesh/Debug/DebugNavmeshManager.cs	83	translate	P2	Use string pulling	!string=字串#Addon:3632:0	使用 string pulling	
+0fbec2a10a	vnavmesh/Debug/DebugNavmeshManager.cs	84	translate	P2	Pathfind to target using navmesh		使用 navmesh 尋路至目標	
+36eafe9de1	vnavmesh/Debug/DebugNavmeshManager.cs	87	translate	P2	Pathfind to target using volume		使用 volume 尋路至目標	
+eebc1f464c	vnavmesh/Debug/DebugNavmeshManager.cs	90	preserve	-	Player	Player=玩家#Addon:973:0		debug data tree: struct fields and values
+e2b0fd2d1b	vnavmesh/Debug/DebugNavmeshManager.cs	91	preserve	-	Target			debug data tree: struct fields and values
+35dc39f39a	vnavmesh/Debug/DebugNavmeshManager.cs	92	preserve	-	Flag	flag=旗標#glossary		debug data tree: struct fields and values
+0aa087af1d	vnavmesh/Debug/DebugNavmeshManager.cs	93	preserve	-	Floor	Floor=抵達層數#Addon:10440:0		debug data tree: struct fields and values
+874d8ec8f5	vnavmesh/Debug/DebugNavmeshManager.cs	107	preserve	-	{0} position: {1:f3}, tile: {2}x{3}, poly: {4:X}			debug data tree: struct fields and values
+3e312f6372	vnavmesh/Debug/DebugNavmeshManager.cs	109	preserve	-	{0} voxel: {1:X}###{2}voxel			debug data tree: struct fields and values
+fab204d70d	vnavmesh/Debug/DebugNavmeshManager.cs	115	internal-id	-	D:\\navmesh.bmp			file path
+9400267fe2	vnavmesh/Debug/DebugPolyMesh.cs	34	preserve	-	Poly mesh			debug data tree: struct fields and values
+888bc80b0c	vnavmesh/Debug/DebugPolyMesh.cs	39	preserve	-	Misc: border size={0}, max edge error={1}, max vertices/poly={2}			debug data tree: struct fields and values
+254021d8ea	vnavmesh/Debug/DebugPolyMesh.cs	41	preserve	-	Vertices ({0})###verts			debug data tree: struct fields and values
+19c5aa2474	vnavmesh/Debug/DebugPolyMesh.cs	47	preserve	-	{0}: {1}x{2}x{3}			debug data tree: struct fields and values
+32afeb2414	vnavmesh/Debug/DebugPolyMesh.cs	53	preserve	-	Polygons ({0})###polys			debug data tree: struct fields and values
+36ddfc42bb	vnavmesh/Debug/DebugPolyMesh.cs	73	preserve	-	Vertex {0}: #{1} = {2}x{3}x{4}			debug data tree: struct fields and values
+68863a913a	vnavmesh/Debug/DebugPolyMesh.cs	79	preserve	-	Adjacency {0}: {1}			debug data tree: struct fields and values
+48cb0b2542	vnavmesh/Debug/DebugPolyMesh.cs	119	log	-	polymesh visualization build time: {0:f3}ms			
+92c1307c02	vnavmesh/Debug/DebugPolyMeshDetail.cs	29	preserve	-	Detail poly mesh			debug data tree: struct fields and values
+17e792cd4f	vnavmesh/Debug/DebugPolyMeshDetail.cs	33	preserve	-	Total size: {0} vertices, {1} triangles			debug data tree: struct fields and values
+09ef5d951d	vnavmesh/Debug/DebugPolyMeshDetail.cs	34	preserve	-	Meshes ({0})###meshes			debug data tree: struct fields and values
+49b9168bc4	vnavmesh/Debug/DebugPolyMeshDetail.cs	46	preserve	-	Mesh {0}: {1} vertices starting at {2}, {3} triangles starting at {4}			debug data tree: struct fields and values
+65b3a0b0b4	vnavmesh/Debug/DebugPolyMeshDetail.cs	58	preserve	-	Triangle {0}: {1}x{2}x{3} ({4:f3}x{5:f3}x{6:f3}), flags={7:X}			debug data tree: struct fields and values
+448074d854	vnavmesh/Debug/DebugPolyMeshDetail.cs	82	log	-	detail polymesh visualization build time: {0:f3}ms			
+3c3da55b9b	vnavmesh/Debug/DebugRecast.cs	13	preserve	-	Num cells: {0}x{1}			debug data tree: struct fields and values
+a9882c8961	vnavmesh/Debug/DebugRecast.cs	20	preserve	-	Bounds: [{0}] - [{1}]			debug data tree: struct fields and values
+d1c0edbc09	vnavmesh/Debug/DebugRecast.cs	21	preserve	-	Cell size: {0}x{1}			debug data tree: struct fields and values
+e428ce90bb	vnavmesh/Debug/DebugRecast.cs	22	preserve	-	Player's cell: {0}x{1}x{2}	Player=玩家#Addon:973:0		debug data tree: struct fields and values
+9e5dec6c96	vnavmesh/Debug/DebugSolidHeightfield.cs	56	preserve	-	Solid heightfield			debug data tree: struct fields and values
+73ebd05828	vnavmesh/Debug/DebugSolidHeightfield.cs	61	preserve	-	Border size: {0}			debug data tree: struct fields and values
+023d964086	vnavmesh/Debug/DebugSolidHeightfield.cs	63	preserve	-	Cells			debug data tree: struct fields and values
+ffad85b76e	vnavmesh/Debug/DebugSolidHeightfield.cs	78	preserve	-	[*x{0}]			
+8d9c669d0a	vnavmesh/Debug/DebugSolidHeightfield.cs	82	preserve	-	[{0}x{1}]			
+eb79a3704f	vnavmesh/Debug/DebugSolidHeightfield.cs	91	preserve	-	{0}-{1} = {2:X}			
+298e8d4392	vnavmesh/Debug/DebugSolidHeightfield.cs	137	log	-	hf visualization build time: {0:f3}ms			
+551ce54318	vnavmesh/Debug/DebugVoxelMap.cs	40	preserve	-	Voxel map			debug data tree: struct fields and values
+71f5b061cc	vnavmesh/Debug/DebugVoxelMap.cs	45	preserve	-	Player's voxel: {0:X} (empty={1})	Player=玩家#Addon:973:0		debug data tree: struct fields and values
+2c01e4f202	vnavmesh/Debug/DebugVoxelMap.cs	50	preserve	-	Level {0}: {1} subdivided, {2} leaves, size={3:f3}, nc={4}x{5}x{6}			debug data tree: struct fields and values
+9241f14402	vnavmesh/Debug/DebugVoxelMap.cs	53	preserve	-	Root tile			debug data tree: struct fields and values
+1f8d6b0be4	vnavmesh/Debug/DebugVoxelMap.cs	55	preserve	-	Query nodes ({0})###query			debug data tree: struct fields and values
+740e81a27b	vnavmesh/Debug/DebugVoxelMap.cs	66	preserve	-	[{0}] {1:X} ({2:f3}-{3:f3}), parent={4}, g={5:f4}, h={6:f4}			debug data tree: struct fields and values
+dc2b123c2a	vnavmesh/Debug/DebugVoxelMap.cs	93	preserve	-	{0}: {1:f3} - {2:f3} ({3} subtiles)			debug data tree: struct fields and values
+060375dd02	vnavmesh/Debug/DebugVoxelMap.cs	104	preserve	-	{0}x{1}x{2}			debug data tree: struct fields and values
+07ee14f211	vnavmesh/Debug/DebugVoxelMap.cs	109	preserve	-	{0}x{1}x{2}			debug data tree: struct fields and values
+81a51ebfab	vnavmesh/Debug/DebugVoxelMap.cs	115	preserve	-	{0} -> #{1}			
+a3152232f7	vnavmesh/Debug/DebugVoxelMap.cs	154	log	-	voxel map visualization build time: {0:f3}ms			
+b0854fc1a0	vnavmesh/IPCProvider.cs	16	preserve	-	Nav.IsReady			
+6de37eb961	vnavmesh/IPCProvider.cs	17	preserve	-	Nav.BuildProgress			
+f937905688	vnavmesh/IPCProvider.cs	18	preserve	-	Nav.Reload			
+2921fafdcc	vnavmesh/IPCProvider.cs	19	preserve	-	Nav.Rebuild			
+271d914db1	vnavmesh/IPCProvider.cs	20	preserve	-	Nav.Pathfind			
+a7b6583e37	vnavmesh/IPCProvider.cs	21	preserve	-	Nav.PathfindWithTolerance			
+3d232b2456	vnavmesh/IPCProvider.cs	22	preserve	-	Nav.PathfindCancelable			
+bd55014376	vnavmesh/IPCProvider.cs	23	preserve	-	Nav.PathfindCancelAll			
+b63a80b371	vnavmesh/IPCProvider.cs	24	preserve	-	Nav.PathfindInProgress			
+b460e724c1	vnavmesh/IPCProvider.cs	25	preserve	-	Nav.PathfindNumQueued			
+744100f552	vnavmesh/IPCProvider.cs	26	preserve	-	Nav.IsAutoLoad			
+63b1b49fd5	vnavmesh/IPCProvider.cs	27	preserve	-	Nav.SetAutoLoad			
+9066c0c4ab	vnavmesh/IPCProvider.cs	28	preserve	-	Nav.BuildBitmap			
+81c69f5998	vnavmesh/IPCProvider.cs	29	preserve	-	Nav.BuildBitmapBounded			
+92731d3692	vnavmesh/IPCProvider.cs	31	preserve	-	Query.Mesh.NearestPoint			
+c5cb9eeb2f	vnavmesh/IPCProvider.cs	32	preserve	-	Query.Mesh.PointOnFloor			
+ff39827911	vnavmesh/IPCProvider.cs	34	preserve	-	Path.MoveTo			
+12e1f0df45	vnavmesh/IPCProvider.cs	35	preserve	-	Path.Stop			
+b247a0f9e3	vnavmesh/IPCProvider.cs	36	preserve	-	Path.IsRunning			
+bdec99853f	vnavmesh/IPCProvider.cs	37	preserve	-	Path.NumWaypoints			
+36b3abab83	vnavmesh/IPCProvider.cs	38	preserve	-	Path.ListWaypoints			
+39d3f6702c	vnavmesh/IPCProvider.cs	39	preserve	-	Path.GetMovementAllowed			
+d486f71091	vnavmesh/IPCProvider.cs	40	preserve	-	Path.SetMovementAllowed			
+ba506fa9d6	vnavmesh/IPCProvider.cs	41	preserve	-	Path.GetAlignCamera			
+1a0ae0d75e	vnavmesh/IPCProvider.cs	42	preserve	-	Path.SetAlignCamera			
+9c134dfc2a	vnavmesh/IPCProvider.cs	43	preserve	-	Path.GetTolerance			
+601cd2e735	vnavmesh/IPCProvider.cs	44	preserve	-	Path.SetTolerance			
+889c616a92	vnavmesh/IPCProvider.cs	46	preserve	-	SimpleMove.PathfindAndMoveTo			
+9e91339427	vnavmesh/IPCProvider.cs	47	preserve	-	SimpleMove.PathfindAndMoveCloseTo			
+d5432e1e53	vnavmesh/IPCProvider.cs	48	preserve	-	SimpleMove.PathfindInProgress			
+b56dabcc9b	vnavmesh/IPCProvider.cs	50	preserve	-	Window.IsOpen			
+ddbecf4442	vnavmesh/IPCProvider.cs	51	preserve	-	Window.SetOpen			
+ab6a72f65b	vnavmesh/IPCProvider.cs	53	preserve	-	DTR.IsShown			
+59716445fa	vnavmesh/IPCProvider.cs	54	preserve	-	DTR.SetShown			
+0c1673e237	vnavmesh/IPCProvider.cs	65	preserve	-	vnavmesh.			
+d478eeca37	vnavmesh/IPCProvider.cs	72	preserve	-	vnavmesh.			
+568b367691	vnavmesh/IPCProvider.cs	79	preserve	-	vnavmesh.			
+708e8c7c37	vnavmesh/IPCProvider.cs	86	preserve	-	vnavmesh.			
+674d8e3c1f	vnavmesh/IPCProvider.cs	93	preserve	-	vnavmesh.			
+8b1bd5e943	vnavmesh/IPCProvider.cs	100	preserve	-	vnavmesh.			
+aec4c36b05	vnavmesh/IPCProvider.cs	107	preserve	-	vnavmesh.			
+60b6e545d9	vnavmesh/IPCProvider.cs	114	preserve	-	vnavmesh.			
+13cd3365d9	vnavmesh/IPCProvider.cs	121	preserve	-	vnavmesh.			
+0d2362d20a	vnavmesh/LayoutUtils.cs	85	preserve	-	E8 ?? ?? ?? ?? 0F B6 53 6C			
+4062c0f7bc	vnavmesh/LayoutUtils.cs	104	preserve	-				
+ea8353ec6f	vnavmesh/LayoutUtils.cs	105	preserve	-				
+2dd3098e96	vnavmesh/LayoutUtils.cs	168	preserve	-	{0:X}			
+f61dcc8162	vnavmesh/LayoutUtils.cs	169	preserve	-	{0}.{1}.{2}.{3}			
+b097d9f6d7	vnavmesh/MainWindow.cs	19	preserve	-	Navmesh			window name
+299dbf3e72	vnavmesh/MainWindow.cs	67	internal-id	-	Tabs			
+7ba15f08b1	vnavmesh/MainWindow.cs	71	translate	P1	Config		設定	
+2987fe029f	vnavmesh/MainWindow.cs	74	translate	P1	Layout	Layout=選擇佈局#Addon:5798:0;Layout=佈局#Addon:5807:0;Layout=規劃#Addon:6237:0	佈局	
+96116ac03e	vnavmesh/MainWindow.cs	77	translate	P1	Collision		碰撞	
+ffd4434752	vnavmesh/MainWindow.cs	80	translate	P1	Navmesh manager		Navmesh 管理器	
+8d38ae86ee	vnavmesh/MainWindow.cs	83	translate	P1	Navmesh custom		自訂 Navmesh	
+0c2a083dd6	vnavmesh/Movement/FollowPath.cs	33	preserve	-	vnav.PathIsRunning			
+e8ab68bf11	vnavmesh/Movement/OverrideCamera.cs	43	preserve	-	48 8B C4 53 48 81 EC ?? ?? ?? ?? 44 0F 29 50 ??			
+2b4078456b	vnavmesh/Movement/OverrideCamera.cs	49	log	-	RMICamera address: 0x{0:X}			
+b585e4701e	vnavmesh/Movement/OverrideMovement.cs	58	preserve	-	E8 ?? ?? ?? ?? 80 7B 3E 00 48 8D 3D			
+6ee4ca0c55	vnavmesh/Movement/OverrideMovement.cs	62	preserve	-	E8 ?? ?? ?? ?? 0F B6 0D ?? ?? ?? ?? B8			
+e1d6e96da1	vnavmesh/Movement/OverrideMovement.cs	67	preserve	-	E8 ?? ?? ?? ?? 84 C0 75 10 38 43 3C			
+30f9d515e8	vnavmesh/Movement/OverrideMovement.cs	68	preserve	-	E8 ?? ?? ?? ?? 84 C0 75 03 88 47 3F			
+de9a452378	vnavmesh/Movement/OverrideMovement.cs	69	log	-	RMIWalkIsInputEnabled1 address: 0x{0:X}			
+1eb3583eb5	vnavmesh/Movement/OverrideMovement.cs	70	log	-	RMIWalkIsInputEnabled2 address: 0x{0:X}			
+c0cddba500	vnavmesh/Movement/OverrideMovement.cs	75	log	-	RMIWalk address: 0x{0:X}			
+3df95f643b	vnavmesh/Movement/OverrideMovement.cs	76	log	-	RMIFly address: 0x{0:X}			
+f1c968ee09	vnavmesh/Movement/OverrideMovement.cs	138	preserve	-	MoveMode			
+e295453f0e	vnavmesh/Movement/OverrideMovement.cs	139	log	-	Legacy mode is now {0}			
+bb31b65e5b	vnavmesh/Movement/OverrideMovement.cs	139	log	-	enabled			
+c772055a54	vnavmesh/Movement/OverrideMovement.cs	139	log	-	disabled			
+5691f85c09	vnavmesh/NavVolume/VoxelMap.cs	24	log	-	Non-power-of-2 cell size not supported: got {0}*{1}*{2}			
+889357fbae	vnavmesh/NavVolume/VoxelPathfind.cs	56	log	-	Bad input cells: {0:X} -> {1:X}			
+d1dd1e3b33	vnavmesh/NavVolume/VoxelSearch.cs	14	log	-	An infinite loop occurred during the pathfind operation. (from={0:X} / {1}, to={2:X} / {3})			exception text
+b0e0e6d418	vnavmesh/NavVolume/Voxelizer.cs	20	log	-	Non-power-of-two size not supported: {0}x{1}x{2}			
+d54f147641	vnavmesh/Navmesh.cs	23	log	-	Incorrect header			
+67b7007378	vnavmesh/Navmesh.cs	26	log	-	Outdated customization version			
+23fccbf371	vnavmesh/NavmeshBuilder.cs	57	log	-	starting building {0}x{1} navmesh, customization = {2} v{3}			
+7b47f54bd1	vnavmesh/NavmeshBuilder.cs	364	log	-	built navmesh tile {0}x{1} in {2}ms			
+1bb509e3fc	vnavmesh/NavmeshCustomization.cs	56	log	-	Unable to find a polygon corresponding with input point {0}			
+72da2501dc	vnavmesh/NavmeshCustomization.cs	131	log	-	Failed to create instance of customization class {0}			
+dceb2f368f	vnavmesh/NavmeshCustomization.cs	160	internal-id	-	<box>			mesh key or file path
+876417d338	vnavmesh/NavmeshCustomization.cs	169	internal-id	-	<cylinder>			mesh key or file path
+bb401deff6	vnavmesh/NavmeshCustomization.cs	189	log	-	This off-mesh connection would span two tiles, but Recast doesn't support these. Please adjust the endpoints or customize the mesh tile size so that both points are inside one tile.			
+0072ba91cf	vnavmesh/NavmeshCustomization.cs	190	log	-	Bounding box of matched tile: {0} <=> {1}			
+e13ed459ed	vnavmesh/NavmeshCustomization.cs	191	log	-	Invalid inter-tile off-mesh connection			
+b824d29948	vnavmesh/NavmeshManager.cs	21	preserve	-				
+79333f2366	vnavmesh/NavmeshManager.cs	44	log	-	Tasks kicked off			
+121e56b571	vnavmesh/NavmeshManager.cs	49	log	-	Disposing			
+bda70f376a	vnavmesh/NavmeshManager.cs	63	preserve	-				
+50b0bd255e	vnavmesh/NavmeshManager.cs	65	log	-	Starting transition from '{0}' to '{1}'			
+12e1f63156	vnavmesh/NavmeshManager.cs	91	log	-	waiting for cutscene			
+8f4e2ebb2b	vnavmesh/NavmeshManager.cs	104	log	-	Kicking off build for '{0}' (reload={1})			
+e0bc1ce127	vnavmesh/NavmeshManager.cs	106	log	-	Mesh loaded: '{0}'			
+a0946d4be1	vnavmesh/NavmeshManager.cs	117	log	-	Mesh replaced			
+2feb900aee	vnavmesh/NavmeshManager.cs	128	log	-	Can't initiate query - navmesh is not loaded			
+729a613ea5	vnavmesh/NavmeshManager.cs	137	log	-	Kicking off pathfind from {0} to {1}			
+2e7561ef3e	vnavmesh/NavmeshManager.cs	142	log	-	Can't pathfind, navmesh did not build successfully			
+41954cb57b	vnavmesh/NavmeshManager.cs	143	log	-	Executing pathfind from {0} to {1}			
+d701fcf48d	vnavmesh/NavmeshManager.cs	146	log	-	Pathfinding done: {0} waypoints			
+043c43bd5f	vnavmesh/NavmeshManager.cs	155	log	-	Can't build bitmap - navmesh creation is in progress			
+cb4876ef11	vnavmesh/NavmeshManager.cs	191	log	-	Generated nav bitmap '{0}' @ {1}: {2}-{3}			
+b5eb5f48e7	vnavmesh/NavmeshManager.cs	200	preserve	-				
+d52aa6c5b2	vnavmesh/NavmeshManager.cs	212	preserve	-				
+c848af8141	vnavmesh/NavmeshManager.cs	217	preserve	-	{0}//{1:X}//{2}//{3}			
+1a082c6fd3	vnavmesh/NavmeshManager.cs	229	preserve	-	X			
+629faac694	vnavmesh/NavmeshManager.cs	231	preserve	-	{0}__{1:X}__{2}__{3}			
+c36725096c	vnavmesh/NavmeshManager.cs	242	log	-	Queueing state clear			
+95c418f255	vnavmesh/NavmeshManager.cs	245	log	-	Clearing state			
+b3acfef27a	vnavmesh/NavmeshManager.cs	256	log	-	Build task started: '{0}'			
+fe4b7a2e59	vnavmesh/NavmeshManager.cs	258	log	-	Customization for '{0}': {1}			
+0b645f7e8e	vnavmesh/NavmeshManager.cs	263	internal-id	-	{0}/{1}.navmesh			mesh key or file path
+aff3b9c238	vnavmesh/NavmeshManager.cs	268	log	-	Loading cache: {0}			
+911f15aa82	vnavmesh/NavmeshManager.cs	277	log	-	Failed to load cache: {0}			
+5c2276fbed	vnavmesh/NavmeshManager.cs	293	log	-	Writing cache: {0}			
+dc0fd0d47d	vnavmesh/NavmeshManager.cs	343	log	-	[NavmeshManager] [{0}] {1}			
+bcd747ae9e	vnavmesh/NavmeshManager.cs	347	log	-	[NavmeshManager] Task failed with error: {0}			
+eaaf37f903	vnavmesh/NavmeshQuery.cs	68	log	-	[pathfind] poly {0:X} -> {1:X}			
+7c93f193e3	vnavmesh/NavmeshQuery.cs	71	log	-	Failed to find a path from {0} ({1:X}) to {2} ({3:X}): failed to find polygon on a mesh			
+21eca4e917	vnavmesh/NavmeshQuery.cs	81	log	-	Failed to find a path from {0} ({1:X}) to {2} ({3:X}): failed to find path on mesh			
+0ac51a1844	vnavmesh/NavmeshQuery.cs	84	log	-	Pathfind took {0:f3}s: {1}			
+463e2dc463	vnavmesh/NavmeshQuery.cs	84	preserve	-	, 			
+0036f217db	vnavmesh/NavmeshQuery.cs	84	preserve	-	X			
+5447d4b603	vnavmesh/NavmeshQuery.cs	97	log	-	Failed to find a path from {0} ({1:X}) to {2} ({3:X}): failed to find straight path ({4:X})			
+ea03c79a44	vnavmesh/NavmeshQuery.cs	114	log	-	Nav volume was not built			
+e32274aab3	vnavmesh/NavmeshQuery.cs	120	log	-	[pathfind] voxel {0:X} -> {1:X}			
+ffdc75d4f2	vnavmesh/NavmeshQuery.cs	123	log	-	Failed to find a path from {0} ({1:X}) to {2} ({3:X}): failed to find empty voxel			
+cd60b92d82	vnavmesh/NavmeshQuery.cs	131	log	-	Failed to find a path from {0} ({1:X}) to {2} ({3:X}): failed to find path on volume			
+71ff09e5ce	vnavmesh/NavmeshQuery.cs	134	log	-	Pathfind took {0:f3}s: {1}			
+a8cfd8f7a8	vnavmesh/NavmeshQuery.cs	134	preserve	-	, 			
+55c4f47fa7	vnavmesh/NavmeshQuery.cs	134	preserve	-	{0} {1:X}			
+5e8a27b70d	vnavmesh/NavmeshRasterizer.cs	133	log	-	Cell size mismatch: {0}x{1}x{2}			
+acaf2240d8	vnavmesh/NavmeshSettings.cs	56	translate	P2	Rasterization: Cell Size (#cs)		點陣化：格子大小 (#cs)	
+3db3f78558	vnavmesh/NavmeshSettings.cs	56	translate	P2	The xz-plane cell size to use for fields. [Limit: > 0] [Units: world]\n\nThe voxelization cell size #cs defines the voxel size along both axes of\nthe ground plane: x and z in Recast. This value is usually derived from the\ncharacter radius `r`. A recommended starting value for #cs is either `r/2`\nor `r/3`. Smaller values of #cs will increase rasterization resolution and\nnavmesh detail, but total generation time will increase exponentially.  In\noutdoor environments, `r/2` is often good enough.  For indoor scenes with\ntight spaces you might want the extra precision, so a value of `r/3` or\nsmaller may give better results.\n\nThe initial instinct is to reduce this value to something very close to zero\nto maximize the detail of the generated navmesh. This quickly becomes a case\nof diminishing returns, however. Beyond a certain point there's usually not\nmuch perceptable difference in the generated navmesh, but huge increases in\ngeneration time.  This hinders your ability to quickly iterate on level\ndesigns and provides little benefit.  The general recommendation here is to\nuse as large a value for #cs as you can get away with.\n\n#cs and #ch define voxel/grid/cell size.  So their values have significant\nside effects on all parameters defined in voxel units.\n\nThe minimum value for this parameter depends on the platform's floating point\naccuracy, with the practical minimum usually around 0.05.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0;!Recast=冷卻時間#Addon:702:0;!Recast=冷卻工次#Addon:703:0	欄位使用的 xz 平面格子大小。[限制：> 0] [單位：世界]\n\n體素化格子大小 #cs 定義了體素沿地平面兩軸的大小：Recast 中的 x 與 z。此值通常由角色半徑 `r` 推導而來。#cs 的建議初始值為 `r/2` 或 `r/3`。較小的 #cs 會提高點陣化解析度與 navmesh 細節，但總產生時間會呈指數增加。在戶外環境中，`r/2` 通常已足夠。在空間狹窄的室內場景，您可能需要額外的精度，因此 `r/3` 或更小的值可能會有更好的結果。\n\n直覺上會想把此值降到非常接近零，以讓產生的 navmesh 細節最大化。然而這很快就會變成報酬遞減。超過某個程度後，產生的 navmesh 通常看不出什麼差異，產生時間卻大幅增加。這會妨礙您快速反覆調整關卡設計，而且幾乎沒有好處。一般建議是盡可能使用較大的 #cs 值。\n\n#cs 與 #ch 定義了體素/網格/格子的大小。因此它們的值對所有以體素為單位的參數都有顯著的副作用。\n\n此參數的最小值取決於平台的浮點數精度，實際最小值通常約為 0.05。	
+64880b0650	vnavmesh/NavmeshSettings.cs	82	translate	P2	Rasterization: Cell Height (#ch)		點陣化：格子高度 (#ch)	
+49e47544af	vnavmesh/NavmeshSettings.cs	82	translate	P2	The y-axis cell size to use for fields. [Limit: > 0] [Units: world]\n\nThe voxelization cell height #ch is defined separately in order to allow for\ngreater precision in height tests. A good starting point for #ch is half the\n#cs value. Smaller #ch values ensure that the navmesh properly connects areas\nthat are only separated by a small curb or ditch.  If small holes are generated\nin your navmesh around where there are discontinuities in height (for example,\nstairs or curbs), you may want to decrease the cell height value to increase\nthe vertical rasterization precision of Recast.\n\n#cs and #ch define voxel/grid/cell size.  So their values have significant\nside effects on all parameters defined in voxel units.\n\nThe minimum value for this parameter depends on the platform's floating point\naccuracy, with the practical minimum usually around 0.05.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0;!Starting Point=返回開始地點#Addon:3784:0;!Recast=冷卻時間#Addon:702:0;!Recast=冷卻工次#Addon:703:0	欄位使用的 y 軸格子大小。[限制：> 0] [單位：世界]\n\n體素化格子高度 #ch 是分開定義的，以便在高度測試中提供更高的精度。#ch 的良好初始值是 #cs 值的一半。較小的 #ch 值可確保 navmesh 正確連接僅被小路緣或溝渠隔開的區域。如果 navmesh 在高度不連續處（例如樓梯或路緣）周圍產生小洞，您可能需要降低格子高度值，以提高 Recast 的垂直點陣化精度。\n\n#cs 與 #ch 定義了體素/網格/格子的大小。因此它們的值對所有以體素為單位的參數都有顯著的副作用。\n\n此參數的最小值取決於平台的浮點數精度，實際最小值通常約為 0.05。	
+301363aa2b	vnavmesh/NavmeshSettings.cs	99	translate	P2	Agent: Height		代理：高度	
+743c1c8e85	vnavmesh/NavmeshSettings.cs	99	translate	P2	Minimum floor to 'ceiling' height that will still allow the floor area to be considered walkable. [Limit: >= 3 * CellHeight] [Units: world]\n\nThis value defines the worldspace height `h` of the agent in voxels. The value\nof #walkableHeight should be calculated as `ceil(h / ch)`.  Note this is based\non #ch not #cs since it's a height value.\n\nPermits detection of overhangs in the source geometry that make the geometry\nbelow un-walkable. The value is usually set to the maximum agent height.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0;!The Source=始源湖#PlaceName:3039:0;!The Source=原初世界#PlaceName:3700:0	仍可將地板區域視為可行走的最小地板到「天花板」高度。[限制：>= 3 * CellHeight] [單位：世界]\n\n此值以體素定義代理在世界空間中的高度 `h`。#walkableHeight 的值應計算為 `ceil(h / ch)`。請注意，由於這是高度值，因此是依據 #ch 而非 #cs。\n\n可偵測來源幾何中使下方幾何無法行走的懸垂結構。此值通常設為代理的最大高度。	
+8fb96bd20c	vnavmesh/NavmeshSettings.cs	109	translate	P2	Agent: Radius	!Radius=範圍#Addon:710:0	代理：半徑	
+c84b6a7471	vnavmesh/NavmeshSettings.cs	109	translate	P2	The distance to erode/shrink the walkable area of the heightfield away from obstructions. [Limit: >= 0] [Units: world]\n\nThe parameter #walkableRadius defines the worldspace agent radius `r` in voxels.\nMost often, this value of #walkableRadius should be calculated as `ceil(r / cs)`.\nNote this is based on #cs since the agent radius is always parallel to the ground\nplane.\n\nIf the #walkableRadius value is greater than zero, the edges of the navmesh will\nbe pushed away from all obstacles by this amount.\n\nA non-zero #walkableRadius allows for much simpler runtime navmesh collision checks.\nThe game only needs to check that the center point of the agent is contained within\na navmesh polygon.  Without this erosion, runtime navigation checks need to collide\nthe geometric projection of the agent's logical cylinder onto the navmesh with the\nboundary edges of the navmesh polygons.\n\nIn general, this is the closest any part of the final mesh should get to an\nobstruction in the source geometry.  It is usually set to the maximum\nagent radius.\n\nIf you want to have tight-fitting navmesh, or want to reuse the same navmesh for\nmultiple agents with differing radii, you can use a `walkableRadius` value of zero.\nBe advised though that you will need to perform your own collisions with the navmesh\nedges, and odd edge cases issues in the mesh generation can potentially occur.  For\nthese reasons, specifying a radius of zero is allowed but is not recommended.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0;!the Game=遊戲開始#Action:8961:0;!The Source=始源湖#PlaceName:3039:0;!The Source=原初世界#PlaceName:3700:0	將高度場的可行走區域從障礙物處侵蝕/縮減的距離。[限制：>= 0] [單位：世界]\n\n參數 #walkableRadius 以體素定義代理在世界空間中的半徑 `r`。通常 #walkableRadius 的值應計算為 `ceil(r / cs)`。請注意，由於代理半徑永遠平行於地平面，因此是依據 #cs。\n\n如果 #walkableRadius 的值大於零，navmesh 的邊緣會以此距離被推離所有障礙物。\n\n非零的 #walkableRadius 可讓執行時的 navmesh 碰撞檢查簡單許多。遊戲只需檢查代理的中心點是否位於某個 navmesh 多邊形內。若沒有這項侵蝕，執行時的導航檢查就必須讓代理邏輯圓柱在 navmesh 上的幾何投影與 navmesh 多邊形的邊界邊進行碰撞。\n\n一般而言，這是最終網格的任何部分可接近來源幾何中障礙物的最近距離。此值通常設為代理的最大半徑。\n\n如果您想要緊密貼合的 navmesh，或想讓多個半徑不同的代理重複使用同一個 navmesh，可以將 `walkableRadius` 設為零。但請注意，您需要自行處理與 navmesh 邊緣的碰撞，而且網格產生時可能會出現奇怪的邊緣案例問題。基於這些原因，可以將半徑指定為零，但不建議這麼做。	
+cc45e1f7d2	vnavmesh/NavmeshSettings.cs	136	translate	P2	Agent: Max Climb		代理：最大攀爬高度	
+c09ce3e1d9	vnavmesh/NavmeshSettings.cs	136	translate	P2	Maximum ledge height that is considered to still be traversable. [Limit: >= 0] [Units: world]\n\nThe #walkableClimb value defines the maximum height of ledges and steps that\nthe agent can walk up. Given a designer-defined `maxClimb` distance in world\nunits, the value of #walkableClimb should be calculated as `ceil(maxClimb / ch)`.\nNote that this is using #ch not #cs because it's a height-based value.\n\nAllows the mesh to flow over low lying obstructions such as curbs and\nup/down stairways. The value is usually set to how far up/down an agent can step.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	仍視為可通行的最大突出邊緣高度。[限制：>= 0] [單位：世界]\n\n#walkableClimb 值定義代理能走上的突出邊緣與台階的最大高度。給定設計者以世界單位定義的 `maxClimb` 距離，#walkableClimb 的值應計算為 `ceil(maxClimb / ch)`。請注意，由於這是以高度為基準的值，因此使用的是 #ch 而非 #cs。\n\n讓網格能越過路緣與上下樓梯等低矮障礙物。此值通常設為代理能向上/向下跨步的高度。	
+abc8d8d35e	vnavmesh/NavmeshSettings.cs	147	translate	P2	Agent: Max Slope		代理：最大坡度	
+8526186427	vnavmesh/NavmeshSettings.cs	147	translate	P2	The maximum slope that is considered walkable. [Limits: 0 <= value < 90] [Units: Degrees]\n\nThe parameter #walkableSlopeAngle is to filter out areas of the world where\nthe ground slope would be too steep for an agent to traverse. This value is\ndefined as a maximum angle in degrees that the surface normal of a polgyon\ncan differ from the world's up vector.  This value must be within the range\n`[0, 90]`.\n\nThe practical upper limit for this parameter is usually around 85 degrees.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	視為可行走的最大坡度。[限制：0 <= 值 < 90] [單位：度]\n\n參數 #walkableSlopeAngle 用來過濾掉世界中地面坡度過陡、代理無法通過的區域。此值定義為多邊形表面法線與世界向上向量之間可相差的最大角度，以度為單位。此值必須在 `[0, 90]` 範圍內。\n\n此參數實際的上限通常約為 85 度。	
+9da1ecb58c	vnavmesh/NavmeshSettings.cs	158	translate	P2	Filtering		過濾	
+3ac5ecadf0	vnavmesh/NavmeshSettings.cs	158	translate	P2	Select which filtering passes to apply to voxelized geometry to remove some classes of artifacts.		選擇要對體素化幾何套用哪些過濾處理，以移除某些類型的瑕疵。	
+055fe26943	vnavmesh/NavmeshSettings.cs	161	translate	P2	Region: Min Size	Region=區域#Addon:870:0	區域：最小大小	
+5f1aceabd7	vnavmesh/NavmeshSettings.cs	161	translate	P2	The minimum number of cells allowed to form isolated island areas. [Limit: >= 0] [Units: voxels]\n\nWatershed partitioning is really prone to noise in the input distance field.\nIn order to get nicer areas, the areas are merged and small disconnected areas\nare removed after the water shed partitioning. The parameter #minRegionArea\ndescribes the minimum isolated region size that is still kept. A region is\nremoved if the number of voxels in the region is less than the square of\n#minRegionArea.\n\nAny regions that are smaller than this area will be marked as unwalkable.\nThis is useful in removing useless regions that can sometimes form on\ngeometry such as table tops, box tops, etc.		允許形成孤立島狀區域的最小格子數。[限制：>= 0] [單位：體素]\n\n分水嶺分割非常容易受到輸入距離場中雜訊的影響。為了得到更好的區域，在分水嶺分割之後會合併各區域，並移除小型的不相連區域。參數 #minRegionArea 描述仍會保留的最小孤立區域大小。如果區域中的體素數量小於 #minRegionArea 的平方，該區域就會被移除。\n\n任何小於此面積的區域都會被標記為不可行走。這有助於移除有時會在桌面、箱頂等幾何上形成的無用區域。	
+69546ec19f	vnavmesh/NavmeshSettings.cs	175	translate	P2	Region: Merge Size	Region=區域#Addon:870:0	區域：合併大小	
+232689952f	vnavmesh/NavmeshSettings.cs	175	translate	P2	Any regions with a span count smaller than this value will, if possible, be merged with larger regions. [Limit: >=0] [Units: voxels]\n\nThe triangulation process works best with small, localized voxel regions.\nThe parameter #mergeRegionArea controls the maximum voxel area of a region\nthat is allowed to be merged with another region.  If you see small patches\nmissing here and there, you could lower the #minRegionArea value.		span 數量小於此值的區域，會在可能時與較大的區域合併。[限制：>=0] [單位：體素]\n\n三角化處理最適合小而集中的體素區域。參數 #mergeRegionArea 控制允許與其他區域合併的區域最大體素面積。如果您看到各處缺少一些小區塊，可以降低 #minRegionArea 的值。	
+71ca1cd63d	vnavmesh/NavmeshSettings.cs	183	translate	P2	Partitioning algorithm		分割演算法	
+f3ecb187b4	vnavmesh/NavmeshSettings.cs	183	translate	P2	There are 3 martitioning methods, each with some pros and cons.		共有 3 種分割方法，各有優缺點。	
+d992110894	vnavmesh/NavmeshSettings.cs	186	translate	P2	Polygonization: Max Edge Length		多邊形化：最大邊長	
+a0c1b18737	vnavmesh/NavmeshSettings.cs	186	translate	P2	The maximum allowed length for contour edges along the border of the mesh. [Limit: >= 0] [Units: world]\n\nIn certain cases, long outer edges may decrease the quality of the resulting\ntriangulation, creating very long thin triangles. This can sometimes be\nremedied by limiting the maximum edge length, causing the problematic long\nedges to be broken up into smaller segments.\n\nThe parameter #maxEdgeLen defines the maximum edge length and is defined in\nterms of voxels. A good value for #maxEdgeLen is something like\n`walkableRadius * 8`. A good way to adjust this value is to first set it really\nhigh and see if your data creates long edges. If it does, decrease #maxEdgeLen\nuntil you find the largest value which improves the resulting tesselation.\n\nExtra vertices will be inserted as needed to keep contour edges below this\nlength. A value of zero effectively disables this feature.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	沿網格邊界的輪廓邊所允許的最大長度。[限制：>= 0] [單位：世界]\n\n在某些情況下，過長的外緣可能會降低產生的三角化品質，產生非常細長的三角形。有時可以透過限制最大邊長來改善，讓有問題的長邊被切分成較小的線段。\n\n參數 #maxEdgeLen 定義最大邊長，並以體素為單位。#maxEdgeLen 的良好值大約是 `walkableRadius * 8`。調整此值的好方法是先設得非常高，看看您的資料是否會產生長邊。如果會，就降低 #maxEdgeLen，直到找到能改善產生結果的最大值。\n\n會視需要插入額外的頂點，讓輪廓邊保持在此長度以下。值為零時實際上會停用此功能。	
+2448a07eff	vnavmesh/NavmeshSettings.cs	203	translate	P2	Polygonization: Max Edge Simplification Error		多邊形化：最大邊緣簡化誤差	
+04ef78c25c	vnavmesh/NavmeshSettings.cs	203	translate	P2	The maximum distance a simplfied contour's border edges should deviate from the original raw contour. [Limit: >=0] [Units: voxels]\n\nWhen the rasterized areas are converted back to a vectorized representation,\nthe #maxSimplificationError describes how loosely the simplification is done.\nThe simplification process uses the Ramer–Douglas-Peucker algorithm,\nand this value describes the max deviation in voxels.\n\nGood values for #maxSimplificationError are in the range `[1.1, 1.5]`.\nA value of `1.3` is a good starting point and usually yields good results.\nIf the value is less than `1.1`, some sawtoothing starts to appear at the\ngenerated edges.  If the value is more than `1.5`, the mesh simplification\nstarts to cut some corners it shouldn't.\n\nThe effect of this parameter only applies to the xz-plane.	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0;!Starting Point=返回開始地點#Addon:3784:0	簡化後輪廓的邊界邊與原始輪廓之間應偏離的最大距離。[限制：>=0] [單位：體素]\n\n將點陣化的區域轉換回向量表示時，#maxSimplificationError 描述簡化的寬鬆程度。簡化處理使用 Ramer–Douglas-Peucker 演算法，此值描述以體素為單位的最大偏差。\n\n#maxSimplificationError 的良好值在 `[1.1, 1.5]` 範圍內。`1.3` 是不錯的初始值，通常能得到良好的結果。如果值小於 `1.1`，產生的邊緣會開始出現鋸齒。如果值大於 `1.5`，網格簡化會開始削去不該削去的角。\n\n此參數的效果只適用於 xz 平面。	
+efaab271de	vnavmesh/NavmeshSettings.cs	219	translate	P2	Polygonization: Max Vertices per Polygon		多邊形化：每個多邊形的最大頂點數	
+f9c2476930	vnavmesh/NavmeshSettings.cs	219	translate	P2	The maximum number of vertices allowed for polygons generated during the contour to polygon conversion process. [Limit: >= 3]\n\nIf the mesh data is to be used to construct a Detour navigation mesh, then the upper limit\nis limited to <= #DT_VERTS_PER_POLYGON.		在輪廓轉多邊形的處理過程中，產生的多邊形所允許的最大頂點數。[限制：>= 3]\n\n如果網格資料要用來建構 Detour 導航網格，上限會被限制為 <= #DT_VERTS_PER_POLYGON。	
+0eddee17cb	vnavmesh/NavmeshSettings.cs	225	translate	P2	Detail Mesh: Sample Distance	!Sample=樣本#Addon:4186:0;Distance=距離#Addon:6691:0	細節網格：取樣距離	
+bba355460c	vnavmesh/NavmeshSettings.cs	225	translate	P2	Sampling distance to use when generating the detail mesh. [Limits: 0 or >= 0.9] [Units: voxels]		產生細節網格時使用的取樣距離。[限制：0 或 >= 0.9] [單位：體素]	
+a98f391ce5	vnavmesh/NavmeshSettings.cs	228	translate	P2	Detail Mesh: Max Sample Error	!Sample=樣本#Addon:4186:0	細節網格：最大取樣誤差	
+87152bc415	vnavmesh/NavmeshSettings.cs	228	translate	P2	The maximum distance the detail mesh surface should deviate from heightfield data. (For height detail only.) [Limit: >= 0] [Units: world]	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	細節網格表面與高度場資料之間應偏離的最大距離。（僅用於高度細節。）[限制：>= 0] [單位：世界]	
+8ff40c3b97	vnavmesh/NavmeshSettings.cs	231	translate	P2	L1 Tile count		L1 Tile 數量	
+68e45ae8f8	vnavmesh/NavmeshSettings.cs	231	translate	P2	Number of tiles per axis for first-level subdivision. Has to be power-of-2. [Limit: 1 <= value <= 32]\nAffects both navmesh and nav volume.		第一層細分中每軸的 tile 數量。必須是 2 的冪次。[限制：1 <= 值 <= 32]\n同時影響 navmesh 與 nav volume。	
+b40059e81d	vnavmesh/NavmeshSettings.cs	235	translate	P2	L2 Tile count		L2 Tile 數量	
+5c907de997	vnavmesh/NavmeshSettings.cs	235	translate	P2	Number of tiles per axis for second-level subdivision. Has to be power-of-2. [Limit: 1 <= value <= 32]\nAffects only nav volume.		第二層細分中每軸的 tile 數量。必須是 2 的冪次。[限制：1 <= 值 <= 32]\n只影響 nav volume。	
+ef6d2f14c0	vnavmesh/NavmeshSettings.cs	239	translate	P2	L3 Voxel count	!L3=左類比搖桿按鍵#Addon:6054:0	L3 體素數量	
+bf19e2f2fd	vnavmesh/NavmeshSettings.cs	239	translate	P2	Number of leaf voxels per axis per tile. Has to be power-of-2. [Limit: 1 <= value <= 32]\nAffects only nav volume.		每個 tile 每軸的葉體素數量。必須是 2 的冪次。[限制：1 <= 值 <= 32]\n只影響 nav volume。	
+3b88c35ca5	vnavmesh/NavmeshSettings.cs	244	translate	P2	Generate climb-down links		產生向下攀爬連結	
+7bff12b07b	vnavmesh/NavmeshSettings.cs	245	translate	P2	Generate jump-down links		產生向下跳躍連結	
+d33cb99799	vnavmesh/NavmeshSettings.cs	246	translate	P2	Ground tolerance		地面容許值	
+f3f59aeba8	vnavmesh/NavmeshSettings.cs	246	translate	P2	Undocumented		未記載	
+eedf09aecd	vnavmesh/NavmeshSettings.cs	247	translate	P2	Climb down distance		向下攀爬距離	
+fcaaaeed86	vnavmesh/NavmeshSettings.cs	247	translate	P2	Horizontal distance for edge climb samples.		邊緣攀爬取樣的水平距離。	
+f154efca3f	vnavmesh/NavmeshSettings.cs	250	translate	P2	Climb down max height		向下攀爬最大高度	
+4f079ae382	vnavmesh/NavmeshSettings.cs	250	translate	P2	Undocumented		未記載	
+995d44e110	vnavmesh/NavmeshSettings.cs	251	translate	P2	Climb down min height		向下攀爬最小高度	
+8b1393a525	vnavmesh/NavmeshSettings.cs	251	translate	P2	Undocumented		未記載	
+e92692e3d2	vnavmesh/NavmeshSettings.cs	252	translate	P2	Edge jump end distance		邊緣跳躍終點距離	
+d9c606fb63	vnavmesh/NavmeshSettings.cs	252	translate	P2	Undocumented		未記載	
+3bdba66613	vnavmesh/NavmeshSettings.cs	253	translate	P2	Edge jump height		邊緣跳躍高度	
+b8e3f13b0e	vnavmesh/NavmeshSettings.cs	253	translate	P2	Undocumented		未記載	
+caf523a59a	vnavmesh/NavmeshSettings.cs	254	translate	P2	Edge jump max drop		邊緣跳躍最大落差	
+1cda2cb017	vnavmesh/NavmeshSettings.cs	254	translate	P2	Undocumented		未記載	
+0b51522a31	vnavmesh/NavmeshSettings.cs	255	translate	P2	Edge jump min drop		邊緣跳躍最小落差	
+c47f51a549	vnavmesh/NavmeshSettings.cs	255	translate	P2	Undocumented		未記載	
+8efdde6fe8	vnavmesh/NavmeshSettings.cs	281	translate	P2	Low-hanging obstacles		低矮障礙物	
+ae9c0167e3	vnavmesh/NavmeshSettings.cs	281	translate	P2	Marks non-walkable spans as walkable if their maximum is within #walkableClimb of the span below them.\n\nThis removes small obstacles and rasterization artifacts that the agent would be able to walk over\nsuch as curbs.  It also allows agents to move up terraced structures like stairs.\n\nObstacle spans are marked walkable if: obstacleSpan.smax - walkableSpan.smax < walkableClimb	!Marks=怪物通緝令#Addon:8417:0;!Move Up=上移#Addon:1778:0;!Move Up=圖層上移#Addon:14081:0	如果不可行走 span 的最大值與其下方 span 的差距在 #walkableClimb 以內，就將其標記為可行走。\n\n這會移除代理能跨過的小型障礙物與點陣化瑕疵，例如路緣。也讓代理能走上樓梯等階梯狀結構。\n\n障礙物 span 在以下條件成立時會被標記為可行走：obstacleSpan.smax - walkableSpan.smax < walkableClimb	
+9684513db5	vnavmesh/NavmeshSettings.cs	289	translate	P2	Ledge spans		突出邊緣 span	
+52a9210a07	vnavmesh/NavmeshSettings.cs	289	translate	P2	Marks spans that are ledges as not-walkable.\n\nA ledge is a span with one or more neighbors whose maximum is further away than #walkableClimb\nfrom the current span's maximum.\nThis method removes the impact of the overestimation of conservative voxelization \nso the resulting mesh will not have regions hanging in the air over ledges.\n\nA span is a ledge if: abs(currentSpan.smax - neighborSpan.smax) > walkableClimb	!Marks=怪物通緝令#Addon:8417:0	將屬於突出邊緣的 span 標記為不可行走。\n\n突出邊緣是指有一個或多個鄰居的最大值與目前 span 最大值的差距超過 #walkableClimb 的 span。\n此方法消除了保守體素化高估所造成的影響，讓產生的網格不會有懸在突出邊緣上方半空中的區域。\n\n在以下條件成立時，span 為突出邊緣：abs(currentSpan.smax - neighborSpan.smax) > walkableClimb	
+1b0e9916ad	vnavmesh/NavmeshSettings.cs	299	translate	P2	Walkable low-height spans		可行走的低高度 span	
+51e3244341	vnavmesh/NavmeshSettings.cs	299	translate	P2	Marks walkable spans as not walkable if the clearance above the span is less than the specified #walkableHeight.\n\nFor this filter, the clearance above the span is the distance from the span's \nmaximum to the minimum of the next higher span in the same column.\nIf there is no higher span in the column, the clearance is computed as the\ndistance from the top of the span to the maximum heightfield height.	!Marks=怪物通緝令#Addon:8417:0	如果 span 上方的淨空小於指定的 #walkableHeight，就將可行走的 span 標記為不可行走。\n\n對此過濾器而言，span 上方的淨空是指從該 span 的最大值到同一欄中下一個較高 span 的最小值之間的距離。\n如果該欄中沒有較高的 span，淨空會計算為從 span 頂端到高度場最大高度的距離。	
+4e9bc483ab	vnavmesh/NavmeshSettings.cs	307	translate	P2	Interiors		內部	
+72bf1679fb	vnavmesh/NavmeshSettings.cs	307	translate	P2	Marks spans inside manifold geometry (or below non-manifold) as non-walkable.	!Marks=怪物通緝令#Addon:8417:0	將流形幾何內部（或非流形幾何下方）的 span 標記為不可行走。	
+bd349857e6	vnavmesh/NavmeshSettings.cs	325	translate	P2	Watershed		分水嶺	
+e8627dbaba	vnavmesh/NavmeshSettings.cs	326	translate	P2	Monotone		單調	
+73f9b77954	vnavmesh/NavmeshSettings.cs	327	translate	P2	Layer		分層	
+b9911a2fb2	vnavmesh/NavmeshSettings.cs	328	preserve	-	???			
+e29cefd6a0	vnavmesh/NavmeshSettings.cs	336	translate	P2	Watershed		分水嶺	
+5717ce187f	vnavmesh/NavmeshSettings.cs	336	translate	P2	Watershed partitioning:\n - the classic Recast partitioning\n - creates the nicest tessellation\n - usually slowest\n - partitions the heightfield into nice regions without holes or overlaps\n - the are some corner cases where this method creates produces holes and overlaps\n    - holes may appear when a small obstacles is close to large open area (triangulation can handle this)\n    - overlaps may occur if you have narrow spiral corridors (i.e stairs), this make triangulation to fail\nGenerally the best choice if you precompute the nacmesh, use this if you have large open areas.	!Recast=冷卻時間#Addon:702:0;!Recast=冷卻工次#Addon:703:0	分水嶺分割：\n - 經典的 Recast 分割\n - 產生最漂亮的鑲嵌\n - 通常最慢\n - 將高度場分割成沒有孔洞或重疊的漂亮區域\n - 在某些邊緣案例中，此方法會產生孔洞與重疊\n    - 小型障礙物靠近大片開闊區域時可能出現孔洞（三角化可以處理）\n    - 如果有狹窄的螺旋通道（例如樓梯），可能會出現重疊，導致三角化失敗\n如果您預先計算 navmesh，這通常是最佳選擇；如果有大片開闊區域，請使用此方法。	
+e11a412d34	vnavmesh/NavmeshSettings.cs	347	translate	P2	Monotone		單調	
+a87f6cd63f	vnavmesh/NavmeshSettings.cs	347	translate	P2	Monotone partitioning:\n - fastest\n - partitions the heightfield into regions without holes and overlaps (guaranteed)\n - creates long thin polygons, which sometimes causes paths with detours\nUse this if you want fast navmesh generation.		單調分割：\n - 最快\n - 將高度場分割成沒有孔洞與重疊的區域（保證）\n - 會產生細長的多邊形，有時導致路徑繞遠路\n如果您想快速產生 navmesh，請使用此方法。	
+f77269f211	vnavmesh/NavmeshSettings.cs	354	translate	P2	Layer		分層	
+427157d2d1	vnavmesh/NavmeshSettings.cs	354	translate	P2	Layer partitioning\n - quite fast\n - partitions the heighfield into non-overlapping regions\n - relies on the triangulation code to cope with holes (thus slower than monotone partitioning)\n - produces better triangles than monotone partitioning\n - does not have the corner cases of watershed partitioning\n - can be slow and create a bit ugly tessellation (still better than monotone)\n   if you have large open areas with small obstacles (not a problem if you use tiles)\nGood choice to use for tiled navmesh with medium and small sized tiles.	!Good=高品質#Addon:227:0;!Good=不錯#Addon:11251:0	分層分割\n - 相當快\n - 將高度場分割成不重疊的區域\n - 依賴三角化程式碼處理孔洞（因此比單調分割慢）\n - 產生的三角形比單調分割好\n - 沒有分水嶺分割的邊緣案例\n - 如果有大片開闊區域與小型障礙物，可能會很慢，並產生有點醜的鑲嵌（仍比單調好）\n   （如果使用 tile 則不是問題）\n適合用於中小型 tile 的分塊 navmesh。	
+201932aefe	vnavmesh/Plugin.cs	16	preserve	-	vnavmesh			
+5b64bd5639	vnavmesh/Plugin.cs	29	internal-id	-	Dalamud.Service`1			reflection type name
+a538e9b4c7	vnavmesh/Plugin.cs	29	preserve	-	Dalamud.Dalamud			
+942b7b5763	vnavmesh/Plugin.cs	30	internal-id	-	Get			reflection method name
+5c3fdf0dff	vnavmesh/Plugin.cs	31	preserve	-	StartInfo			
+e73a1c563a	vnavmesh/Plugin.cs	32	preserve	-				
+e6c5916ebd	vnavmesh/Plugin.cs	32	preserve	-	cs.json			
+64330b6f76	vnavmesh/Plugin.cs	41	internal-id	-	{0}/meshcache			cache path
+f61e74bb98	vnavmesh/Plugin.cs	56	translate	P0	Opens the debug menu.\n/vnav moveto <X> <Y> <Z> → move to raw coordinates\n/vnav movedir <X> <Y> <Z> → move this many units over (relative to player facing)\n/vnav movetarget → move to target's position\n/vnav moveflag → move to flag position\n/vnav flyto <X> <Y> <Z> → fly to raw coordinates\n/vnav flydir <X> <Y> <Z> → fly this many units over (relative to player facing)\n/vnav flytarget → fly to target's position\n/vnav flyflag → fly to flag position\n/vnav stop → stop all movement\n/vnav reload → reload current territory's navmesh from cache\n/vnav rebuild → rebuild current territory's navmesh from scratch\n/vnav aligncamera → toggle aligning camera to movement direction\n/vnav aligncamera true|yes|enable → enable aligning camera to movement direction\n/vnav aligncamera false|no|disable → disable aligning camera to movement direction\n/vnav dtr → toggle dtr status\n/vnav collider → toggle collision debug visualization	flag=旗標#glossary	開啟偵錯選單。\n/vnav moveto <X> <Y> <Z> → 移動到原始座標\n/vnav movedir <X> <Y> <Z> → 移動指定的單位數（相對於玩家面向）\n/vnav movetarget → 移動到目標的位置\n/vnav moveflag → 移動到旗標位置\n/vnav flyto <X> <Y> <Z> → 飛行到原始座標\n/vnav flydir <X> <Y> <Z> → 飛行指定的單位數（相對於玩家面向）\n/vnav flytarget → 飛行到目標的位置\n/vnav flyflag → 飛行到旗標位置\n/vnav stop → 停止所有移動\n/vnav reload → 從快取重新載入目前區域的 navmesh\n/vnav rebuild → 從頭重新建置目前區域的 navmesh\n/vnav aligncamera → 切換是否將鏡頭對齊移動方向\n/vnav aligncamera true|yes|enable → 啟用將鏡頭對齊移動方向\n/vnav aligncamera false|no|disable → 停用將鏡頭對齊移動方向\n/vnav dtr → 切換 DTR 狀態\n/vnav collider → 切換碰撞偵錯視覺化	
+1d3c86c189	vnavmesh/Plugin.cs	78	preserve	-	/vnav			
+6879a00865	vnavmesh/Plugin.cs	79	preserve	-	/vnavmesh			
+eaa766197b	vnavmesh/Plugin.cs	88	preserve	-	/vnav			
+042cd0568b	vnavmesh/Plugin.cs	89	preserve	-	/vnavmesh			
+826b3eb427	vnavmesh/Plugin.cs	110	preserve	-	[{0}] {1}			
+82091814f8	vnavmesh/Plugin.cs	131	log	-	cmd: '{0}', args: '{1}'			
+b565f42e9a	vnavmesh/Plugin.cs	141	preserve	-	reload			
+f0142d8bfc	vnavmesh/Plugin.cs	144	preserve	-	rebuild			
+ac8b62d35f	vnavmesh/Plugin.cs	147	preserve	-	moveto			
+582622f98b	vnavmesh/Plugin.cs	150	preserve	-	movedir			
+147d3f34fc	vnavmesh/Plugin.cs	154	preserve	-	movetarget			
+4885cc9b84	vnavmesh/Plugin.cs	159	preserve	-	moveflag			
+d783452bd2	vnavmesh/Plugin.cs	162	preserve	-	flyto			
+74e7958184	vnavmesh/Plugin.cs	165	preserve	-	flydir			
+e22580aa80	vnavmesh/Plugin.cs	169	preserve	-	flytarget			
+2c6e9d22a7	vnavmesh/Plugin.cs	174	preserve	-	flyflag			
+9504fb31eb	vnavmesh/Plugin.cs	177	preserve	-	stop			
+b4e8408daf	vnavmesh/Plugin.cs	181	preserve	-	aligncamera			
+c822ad8a8a	vnavmesh/Plugin.cs	188	preserve	-	dtr			
+b89fb870a5	vnavmesh/Plugin.cs	192	preserve	-	collider			
+fbe2f11a07	vnavmesh/Plugin.cs	223	preserve	-	true			
+6208baf7df	vnavmesh/Plugin.cs	223	preserve	-	yes			
+8bc24f7e26	vnavmesh/Plugin.cs	223	preserve	-	enable			
+1462edcd5c	vnavmesh/Plugin.cs	225	preserve	-	false			
+ec7d3d7176	vnavmesh/Plugin.cs	225	preserve	-	no			
+05aad6923d	vnavmesh/Plugin.cs	225	preserve	-	disable			
+9e527c2656	vnavmesh/Render/EffectMesh.cs	151	internal-id	-	struct Vertex\n{\n    float3 pos : Position;\n};\n\nstruct Instance\n{\n    float4 worldColX : World0;\n    float4 worldColY : World1;\n    float4 worldColZ : World2;\n    float4 color : Color;\n};\n\nstruct VSOutput\n{\n    float3 relPos : Position;\n    float4 color : Color;\n    float4 projPos : SV_Position;\n};\n\nstruct Constants\n{\n    float4x4 viewProj;\n    float3 cameraPos;\n    float lightingWorldYThreshold;\n};\nConstants k : register(c0);\n\nVSOutput vs(Vertex v, Instance i)\n{\n    VSOutput res;\n    float4 lp = float4(v.pos, 1.0);\n    float wx = dot(lp, i.worldColX);\n    float wy = dot(lp, i.worldColY);\n    float wz = dot(lp, i.worldColZ);\n    res.relPos = float3(wx, wy, wz) - k.cameraPos;\n    res.color = i.color;\n    res.projPos = mul(float4(wx, wy, wz, 1), k.viewProj);\n    return res;\n}\n\nfloat4 psUnlit(VSOutput input) : SV_Target\n{\n    return input.color;\n}\n\nfloat4 ps(VSOutput input) : SV_Target\n{\n    // calculate world-space triangle normal\n    float3 ab = ddx(input.relPos);\n    float3 ac = ddy(input.relPos);\n    float3 normal = normalize(cross(ab, ac));\n\n    // lighting calculations are taken from recast demo\n    float tint = 0.216 * (2 + normal.x + normal.z);\n    float3 lighting = float3(tint, tint, tint);\n    if (-normal.y < k.lightingWorldYThreshold)\n        lighting = /*float3(0,0,0);*/lerp(lighting, float3(0.45, 0.15, 0), 0.4);\n\n    float4 color = input.color;\n    color.rgb *= lighting;\n\n    // to give some idea of depth, attenuate color by z-based 'fog'\n    //float fogStart = 0.1;\n    //float fogEnd = 1.25;\n    //float fogFactor = saturate((input.projPos.w / 500 - fogStart) / (fogEnd - fogStart));\n    //float fogFactor = input.projPos.w < 100 ? 0 : 1;\n    //float3 color = lerp(input.color.rgb, float3(0.3, 0.3, 0.32), fogFactor);\n    //return float4(color, input.color.a);\n    return color;\n}	instance=分線#glossary;World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		HLSL shader source or semantic
+11934ad1bf	vnavmesh/Render/EffectMesh.cs	224	internal-id	-	vs			HLSL shader source or semantic
+e54cc8e8e9	vnavmesh/Render/EffectMesh.cs	224	preserve	-	vs_5_0			
+8490a91e9a	vnavmesh/Render/EffectMesh.cs	225	log	-	VS compile: {0}			
+eb4b5a8f5b	vnavmesh/Render/EffectMesh.cs	228	preserve	-	psUnlit			
+0a2be4d203	vnavmesh/Render/EffectMesh.cs	228	preserve	-	ps_5_0			
+13687f3957	vnavmesh/Render/EffectMesh.cs	229	log	-	PS Unlit compile: {0}			
+bdad1e0e82	vnavmesh/Render/EffectMesh.cs	232	internal-id	-	ps			HLSL shader source or semantic
+91a3549f15	vnavmesh/Render/EffectMesh.cs	232	preserve	-	ps_5_0			
+8cff9beead	vnavmesh/Render/EffectMesh.cs	233	log	-	PS compile: {0}			
+3936aadba4	vnavmesh/Render/EffectMesh.cs	240	internal-id	-	Position			HLSL shader source or semantic
+8b8dc3f9ec	vnavmesh/Render/EffectMesh.cs	241	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		HLSL shader source or semantic
+596cf682ac	vnavmesh/Render/EffectMesh.cs	242	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		HLSL shader source or semantic
+f2491bab15	vnavmesh/Render/EffectMesh.cs	243	internal-id	-	World	World=全 World#Addon:1292:0;World=world#Addon:1570:0;World=全世界#Addon:1571:0;World=界內招募#Addon:10891:0;World=World內招募#Addon:10917:0;World=World#Addon:13634:0;World=World名#Addon:15833:0		HLSL shader source or semantic
+a37e4c9a19	vnavmesh/Render/EffectMesh.cs	244	internal-id	-	Color			HLSL shader source or semantic
+2cf1b0a921	vnavmesh/Render/RenderBuffer.cs	65	log	-	Buffer overflow			
+abdc036623	vnavmesh/SceneDefinition.cs	54	internal-id	-	{0}/collision			mesh key or file path
+bb7ed7d961	vnavmesh/SceneExtractor.cs	63	internal-id	-	<box>			mesh key or file path
+bf8da3ea6d	vnavmesh/SceneExtractor.cs	64	internal-id	-	<sphere>			mesh key or file path
+d64820b2e0	vnavmesh/SceneExtractor.cs	65	internal-id	-	<cylinder>			mesh key or file path
+f2b3ba3c12	vnavmesh/SceneExtractor.cs	66	internal-id	-	<plane one-sided>			mesh key or file path
+29b9e2f670	vnavmesh/SceneExtractor.cs	67	internal-id	-	<plane two-sided>			mesh key or file path
+2e0e120430	vnavmesh/SceneExtractor.cs	68	internal-id	-	<mesh cylinder>			mesh key or file path
+e0f1728601	vnavmesh/SceneExtractor.cs	96	preserve	-	/list.pcb			
+1979e45993	vnavmesh/SceneExtractor.cs	104	internal-id	-	{0}/tr{1:d4}.pcb			mesh key or file path
+db2d095b00	vnavmesh/SceneExtractor.cs	166	preserve	-				
+cadf96beb8	vnavmesh/SceneExtractor.cs	170	preserve	-				
+c901cd0bb7	vnavmesh/SceneExtractor.cs	192	preserve	-				
+1bb30ef1af	vnavmesh/SceneExtractor.cs	239	log	-	Sphere {0:X} has non-uniform scale			
+8e2ab2b172	vnavmesh/vnavmesh.json	4	hardcoded	P0	Move around!		四處移動！	
+1b181f3e86	vnavmesh/vnavmesh.json	5	hardcoded	P0	Utility to automatically move the character around in the world, skilfully avoiding any obstacles.	!World=全 World#Addon:1292:0;!World=world#Addon:1570:0;!World=全世界#Addon:1571:0;!World=界內招募#Addon:10891:0;!World=World內招募#Addon:10917:0;!World=World#Addon:13634:0;!World=World名#Addon:15833:0	自動讓角色在世界中四處移動，並巧妙避開所有障礙物的工具。	

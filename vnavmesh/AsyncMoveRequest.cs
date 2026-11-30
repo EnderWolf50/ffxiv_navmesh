@@ -52,7 +52,7 @@ public class AsyncMoveRequest : IDisposable
             }
             catch (Exception ex)
             {
-                Plugin.DuoLog(ex, "Failed to find path");
+                Plugin.DuoLog(ex, Loc.T("Failed to find path"));
             }
             _pendingTask.Dispose();
             _pendingTask = null;

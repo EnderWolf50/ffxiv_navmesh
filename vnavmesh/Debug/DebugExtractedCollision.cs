@@ -132,9 +132,9 @@ public class DebugExtractedCollision : IDisposable
         if (!nr.Opened)
             return;
 
-        ImGui.InputText("Filter", ref _meshFilter);
+        ImGui.InputText(Loc.T("Filter"), ref _meshFilter);
 
-        if (ImGui.Button("Export to DotRecast obj file"))
+        if (ImGui.Button(Loc.T("Export to DotRecast obj file")))
             ExportMesh();
 
         int meshIndex = 0;

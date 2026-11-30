@@ -198,31 +198,31 @@ class DebugNavmeshCustom : IDisposable
 
     public void Draw()
     {
-        using (var nsettings = _tree.Node("Navmesh properties"))
+        using (var nsettings = _tree.Node(Loc.T("Navmesh properties")))
         {
             if (nsettings.Opened)
             {
-                ImGui.Checkbox("Support flying", ref _settings.Flyable);
-                ImGui.Checkbox("Load existing territory customization", ref _settings.LoadExisting);
+                ImGui.Checkbox(Loc.T("Support flying"), ref _settings.Flyable);
+                ImGui.Checkbox(Loc.T("Load existing territory customization"), ref _settings.LoadExisting);
                 _settings.Settings.Draw();
             }
         }
 
         using (var d = ImRaii.Disabled(_navmesh.CurrentState == AsyncBuilder.State.InProgress))
         {
-            if (ImGui.Button("Rebuild navmesh"))
+            if (ImGui.Button(Loc.T("Rebuild navmesh")))
             {
                 Clear();
                 _navmesh.Rebuild(_settings, true);
             }
             ImGui.SameLine();
-            if (ImGui.Button("Rebuild scene extract only"))
+            if (ImGui.Button(Loc.T("Rebuild scene extract only")))
             {
                 Clear();
                 _navmesh.Rebuild(_settings, false);
             }
             ImGui.SameLine();
-            ImGui.TextUnformatted($"State: {_navmesh.CurrentState}");
+            ImGui.TextUnformatted(Loc.F("State: {0}", _navmesh.CurrentState));
         }
 
         if (_navmesh.CurrentState != AsyncBuilder.State.Ready)
@@ -231,7 +231,7 @@ class DebugNavmeshCustom : IDisposable
         ImGui.InputFloat("X", ref _dest.X);
         ImGui.InputFloat("Y", ref _dest.Y);
         ImGui.InputFloat("Z", ref _dest.Z);
-        if (ImGui.Button("Pathfind"))
+        if (ImGui.Button(Loc.T("Pathfind")))
         {
             var player = Service.ClientState.LocalPlayer;
             var playerPos = player?.Position ?? default;
@@ -306,7 +306,7 @@ class DebugNavmeshCustom : IDisposable
 
         using var dt = _tree.Node("Detour navmesh");
         if (dt.Opened)
-            _tree.LeafNode("Loaded mesh replaced with custom build, check Navmesh Manager tab");
+            _tree.LeafNode(Loc.T("Loaded mesh replaced with custom build, check Navmesh Manager tab"));
     }
 
     private void Clear()

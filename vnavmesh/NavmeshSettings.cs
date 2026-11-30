@@ -241,8 +241,8 @@ public class NavmeshSettings
             Affects only nav volume.
             """);
 
-        ImGui.Checkbox("Generate climb-down links", ref GenerateEdgeClimbLinks);
-        ImGui.Checkbox("Generate jump-down links", ref GenerateEdgeJumpLinks);
+        ImGui.Checkbox(Loc.T("Generate climb-down links"), ref GenerateEdgeClimbLinks);
+        ImGui.Checkbox(Loc.T("Generate jump-down links"), ref GenerateEdgeJumpLinks);
         DrawConfigFloat(ref GroundTolerance, 0, 50, 0.1f, "Ground tolerance", "Undocumented");
         DrawConfigFloat(ref ClimbDownDistance, 0, 100, 0.1f, "Climb down distance", """
             Horizontal distance for edge climb samples.
@@ -258,24 +258,24 @@ public class NavmeshSettings
     private void DrawConfigFloat(ref float value, float min, float max, float increment, string label, string help)
     {
         ImGui.SetNextItemWidth(300);
-        ImGui.InputFloat(label, ref value);
-        ImGuiComponents.HelpMarker(help);
+        ImGui.InputFloat(Loc.T(label), ref value);
+        ImGuiComponents.HelpMarker(Loc.T(help));
     }
 
     private void DrawConfigInt(ref int value, int min, int max, int increment, string label, string help)
     {
         ImGui.SetNextItemWidth(300);
-        ImGui.InputInt(label, ref value);
-        ImGuiComponents.HelpMarker(help);
+        ImGui.InputInt(Loc.T(label), ref value);
+        ImGuiComponents.HelpMarker(Loc.T(help));
     }
 
     private void DrawConfigFilteringCombo(ref Filter value, string label, string help)
     {
         ImGui.SetNextItemWidth(300);
-        using var combo = ImRaii.Combo(label, value.ToString());
+        using var combo = ImRaii.Combo(Loc.T(label), value.ToString());
         if (!combo)
         {
-            ImGuiComponents.HelpMarker(help);
+            ImGuiComponents.HelpMarker(Loc.T(help));
             return;
         }
         DrawConfigFilteringEnum(ref value, Filter.LowHangingObstacles, "Low-hanging obstacles", """
@@ -312,24 +312,24 @@ public class NavmeshSettings
     private void DrawConfigFilteringEnum(ref Filter value, Filter mask, string label, string help)
     {
         bool set = value.HasFlag(mask);
-        if (ImGui.Checkbox(label, ref set))
+        if (ImGui.Checkbox(Loc.T(label), ref set))
             value ^= mask;
-        ImGuiComponents.HelpMarker(help);
+        ImGuiComponents.HelpMarker(Loc.T(help));
     }
 
     private void DrawConfigPartitioningCombo(ref RcPartition value, string label, string help)
     {
         ImGui.SetNextItemWidth(300);
-        using var combo = ImRaii.Combo(label, value switch
+        using var combo = ImRaii.Combo(Loc.T(label), value switch
         {
-            RcPartition.WATERSHED => "Watershed",
-            RcPartition.MONOTONE => "Monotone",
-            RcPartition.LAYERS => "Layer",
+            RcPartition.WATERSHED => Loc.T("Watershed"),
+            RcPartition.MONOTONE => Loc.T("Monotone"),
+            RcPartition.LAYERS => Loc.T("Layer"),
             _ => "???"
         });
         if (!combo)
         {
-            ImGuiComponents.HelpMarker(help);
+            ImGuiComponents.HelpMarker(Loc.T(help));
             return;
         }
 
@@ -366,8 +366,8 @@ public class NavmeshSettings
 
     private void DrawConfigPartitioningEnum(ref RcPartition value, RcPartition choice, string label, string help)
     {
-        if (ImGui.RadioButton(label, value.Equals(choice)))
+        if (ImGui.RadioButton(Loc.T(label), value.Equals(choice)))
             value = choice;
-        ImGuiComponents.HelpMarker(help);
+        ImGuiComponents.HelpMarker(Loc.T(help));
     }
 }
