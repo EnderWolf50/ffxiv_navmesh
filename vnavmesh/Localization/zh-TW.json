@@ -28,7 +28,7 @@
   "Edge jump height": "邊緣跳躍高度",
   "Edge jump max drop": "邊緣跳躍最大落差",
   "Edge jump min drop": "邊緣跳躍最小落差",
-  "Enable DTR bar": "啟用 DTR 欄",
+  "Enable DTR bar": "啟用基本情報列",
   "Export bitmap": "匯出點陣圖",
   "Export to DotRecast obj file": "匯出為 DotRecast obj 檔案",
   "Failed to find path": "找不到路徑",
