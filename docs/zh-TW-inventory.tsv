@@ -13,7 +13,7 @@ a55ca7937b	vnavmesh/AsyncMoveRequest.cs	72	log	-	Queueing {0}-to {1:f3}{2}
 d169d88431	vnavmesh/AsyncMoveRequest.cs	72	log	-	move			
 afe2dda435	vnavmesh/BitMask.cs	56	preserve	-	{0:X}			
 aa157dd398	vnavmesh/Config.cs	37	translate	P1	Automatically load/build navigation data when changing zones		切換區域時自動載入/建置導航資料	
-29ce2d903c	vnavmesh/Config.cs	39	translate	P1	Enable DTR bar		啟用基本情報列	glossary: DTR bar=基本情報列
+29ce2d903c	vnavmesh/Config.cs	39	translate	P1	Enable DTR bar	DTR bar=基本情報列#glossary	啟用基本情報列	glossary: DTR bar=基本情報列
 86a24fdce0	vnavmesh/Config.cs	41	translate	P1	Show detailed query status in DTR		在 DTR 中顯示詳細查詢狀態	
 3f5ce0f11d	vnavmesh/Config.cs	43	translate	P1	Align camera to movement direction		將鏡頭對齊移動方向	
 988f6fb1c1	vnavmesh/Config.cs	48	translate	P1	Camera height (degrees)	Camera=靠近玩家#Addon:4044:0;Camera=鏡頭#Addon:6078:0	鏡頭高度（度）	
