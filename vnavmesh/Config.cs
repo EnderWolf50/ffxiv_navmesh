@@ -104,6 +104,9 @@ public class Config
 
     public void Load(FileInfo file)
     {
+        if (!File.Exists(file.FullName))
+            return;
+
         try
         {
             var contents = File.ReadAllText(file.FullName);

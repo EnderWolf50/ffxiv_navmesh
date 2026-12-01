@@ -15,6 +15,7 @@ No dependency, version, navigation or IPC changes. The branch adds these mainten
 - `AGENTS.md`: identifies this branch and its IPC, behavior and build-version invariants.
 - `docs/TW_API13_CHANGES.md`: records lineage, the reference audit and verification limits.
 - Traditional Chinese (Taiwan) interface localization: added `vnavmesh/Loc.cs`, embedded `vnavmesh/Localization/zh-TW.json` (146 catalog entries) in `vnavmesh.csproj`, recorded the string audit in `docs/zh-TW-inventory.tsv`, and called `Loc.Init`/`Loc.Dispose` in `Plugin.cs`. Wrapped with `Loc.T`/`Loc.F` (Chinese only while Dalamud's `UiLanguage` is `tw`, English otherwise): the `/vnav` help message, the Config tab in `Config.cs`, the tab names in `MainWindow.cs`, the DTR status in `DTRProvider.cs`, the "Failed to find path" chat message in `AsyncMoveRequest.cs`, the navmesh build parameters and their help in `NavmeshSettings.cs` (inside its draw helpers), and the debug tabs' controls in `Debug/`. The debug tabs' data trees (struct fields and values) stay English. Hard-coded: `Punchline` and `Description` in `vnavmesh/vnavmesh.json`. No IPC, command token or navigation change.
+- `vnavmesh/Config.cs`: `Load` returns, keeping the defaults, when `vnavmesh.json` does not exist yet, instead of letting `File.ReadAllText` throw and logging `Failed to load config` as an error on the first start in a new Dalamud profile. Upstream master still reads the file unguarded; reported upstream.
 
 Reference audit (six non-merge commits; the additional merge commit introduces no separate change):
 
